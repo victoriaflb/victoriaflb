@@ -1,79 +1,155 @@
+<p align="right"><b>Idioma:</b></p>
+<p align="right">
+  <img src="https://img.shields.io/badge/🇧🇷%20Português-BR-0F7727?style=for-the-badge" alt="Português do Brasil, idioma atual do perfil">
+  <a href="./README.en.md">
+    <img src="https://img.shields.io/badge/🇺🇸%20English-US-8B0000?style=for-the-badge" alt="Ler este perfil em inglês">
+  </a>
+</p>
+
+<!-- CABEÇALHO -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1038,50:5B21B6,100:8B5CF6&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ci%C3%AAncia%20de%20Dados%20%C2%B7%20Engenharia%20de%20Dados&descAlignY=60&descSize=20" width="100%" alt="Banner ilustrado com ondas em degradê roxo exibindo o título: Maria Victória Farias, Ciência de Dados e Engenharia de Dados">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Engenharia+e+Ci%C3%AAncia+de+Dados;Python+%7C+SQL+%7C+Apache+Spark;Pipelines+Bronze+%2F+Silver+%2F+Gold;Em+busca+de+oportunidade+J%C3%BAnior+ou+Est%C3%A1gio+em+Dados" alt="Texto digitado animado: Engenharia e Ciência de Dados, Python, SQL e Apache Spark, pipelines Bronze, Silver e Gold, em busca de oportunidade Júnior ou Estágio em Dados">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
+  </a>
+  &nbsp;
+  <a href="https://github.com/victoriaflb" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-victoriaflb-111111?style=for-the-badge&logo=github&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no GitHub">
+  </a>
+</p>
+
+<p align="center">
+  📍 João Pessoa, Paraíba, Brasil &nbsp;•&nbsp; 🎯 Vagas de <b>Dados Júnior</b> e <b>Estágio em Dados</b> — remoto em todo o Brasil ou presencial/híbrido em João Pessoa
+</p>
+
+---
+
+## 👩🏻‍💻 Sobre mim
+
+Sou profissional em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.
+
+- 🎓 **Base técnica:** Análise e Desenvolvimento de Sistemas (UNIPÊ, 2024).
+
+- 📚 **Formação contínua:** MBA em Engenharia e Ciência de Dados (UNIESP), com conclusão prevista para 2027.
+
+- 🏗️ **Diferencial em Engenharia de Dados:** pipelines na arquitetura **Medalhão (Bronze / Silver / Gold)** com Apache Spark/PySpark, schemas explícitos, testes de qualidade antes da publicação da camada Gold e quarentena de registros inconsistentes — sem exclusão silenciosa de dados.
+
+- 🗄️ **Bancos de dados:** modelagem relacional e SQL em PostgreSQL e MySQL, incluindo cenários de alta disponibilidade, réplicas e failover.
+
+- 🌎 **Inglês:** intermediário/técnico, em curso no CNA.
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,git,github,linux,java,js" height="50" alt="Ícones de ferramentas: Python, MySQL, PostgreSQL, Docker, Git, GitHub, Linux, Java e JavaScript">
+</div>
 
-# Maria Victória Farias
+<br>
 
-### Ciência de Dados · Engenharia de Dados · Bancos de Dados
+| Área | O que utilizo |
+| :-- | :-- |
+| **Engenharia de Dados** | Arquitetura Medalhão (Bronze/Silver/Gold), Apache Spark / PySpark, MinIO (armazenamento de objetos), Parquet, schemas explícitos e testes de qualidade de dados |
+| **Ciência e Análise de Dados** | Python, Jupyter Notebook, análise exploratória e perguntas de negócio respondidas a partir da camada Gold |
+| **Bancos de Dados** | PostgreSQL e MySQL: modelagem relacional, SQL, réplicas, alta disponibilidade e failover (medição de RTO/RPO) |
+| **Versionamento & Ferramentas** | Git, GitHub, Docker e Linux |
+| **Base de Desenvolvimento** | Java, JavaScript, HTML/CSS e Flutter |
+| **Em estudo ativo** | Engenharia e Ciência de Dados (MBA — UNIESP) e inglês (CNA) |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victoriaflb)
+---
 
-📍 João Pessoa — PB, Brasil
+## 🌟 Projetos em destaque
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏅 Pipeline Medalhão — League of Legends</h3>
+      <p>Pipeline de dados de ponta a ponta sobre partidas ranqueadas de <b>League of Legends</b> (mais de <b>1,8 milhão</b> de registros de participantes), da ingestão do dado bruto até tabelas analíticas que respondem perguntas de negócio sobre desempenho de campeões e fatores de vitória.</p>
+      <p><b>Destaques técnicos:</b> arquitetura <b>Bronze / Silver / Gold</b>, <code>PySpark</code>, <code>MinIO</code>, <code>Parquet</code>, schemas explícitos, testes de qualidade com bloqueio de publicação e quarentena de partidas incompletas.</p>
+      <p>
+        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches">💻 Ver código</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Incidente B — Failover PostgreSQL</h3>
+      <p>Cenário de <b>alta disponibilidade e réplicas (DBaaS)</b>: failover de <b>PostgreSQL</b> após um ataque de ransomware, com medição de <b>RTO</b> (tempo de recuperação) e <b>RPO</b> (perda máxima de dados).</p>
+      <p><b>Destaques técnicos:</b> replicação, estratégia de recuperação de desastre e ambiente conteinerizado com <code>Docker</code>.</p>
+      <p>
+        <a href="https://github.com/victoriaflb/incidente-B">💻 Ver código</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Bootcamp Amazing Data Intelligence</h3>
+      <p>Projeto de entrega da pós-graduação em <b>Engenharia e Ciência de Dados</b>, com análise de dados desenvolvida em <b>Jupyter Notebook</b>.</p>
+      <p><b>Destaques técnicos:</b> exploração e análise de dados em <code>Python</code> com notebooks documentados.</p>
+      <p>
+        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence">💻 Ver código</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 Caixa de Filmes</h3>
+      <p>Trabalho de conclusão da disciplina de <b>Programação para Dispositivos Móveis</b>: aplicativo de catálogo de filmes desenvolvido em <b>Dart/Flutter</b>.</p>
+      <p><b>Destaques técnicos:</b> desenvolvimento mobile multiplataforma e consumo de dados em aplicativo.</p>
+      <p>
+        <a href="https://github.com/victoriaflb/caixadefilmes">💻 Ver código</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧩 Onde cada habilidade aparece
+
+| Habilidade / Recurso | Repositório de referência |
+| :-- | :-- |
+| **Arquitetura Medalhão (Bronze/Silver/Gold)** | [Pipeline Medalhão — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
+| **Apache Spark / PySpark, MinIO e Parquet** | [Pipeline Medalhão — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
+| **Qualidade de dados e quarentena de registros** | [Pipeline Medalhão — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
+| **PostgreSQL, réplicas e failover (RTO/RPO)** | [Incidente B](https://github.com/victoriaflb/incidente-B) |
+| **Análise de dados em Jupyter Notebook** | [Bootcamp Amazing Data Intelligence](https://github.com/victoriaflb/bootcamp-amazing-data-intelligence) |
+| **Desenvolvimento mobile (Dart/Flutter)** | [Caixa de Filmes](https://github.com/victoriaflb/caixadefilmes) |
+| **Java e orientação a objetos** | [Challenge DIO — Modelando iPhone UML](https://github.com/victoriaflb/Challenge-DIO-Modelando-Iphone-UML) • [DIO Trilha Java Básico](https://github.com/victoriaflb/dio-trilha-java-basico) |
+| **Front-end (HTML, CSS, JavaScript, TypeScript)** | [Replica Spotify](https://github.com/victoriaflb/ReplicaSpotify) • [G1 Clone](https://github.com/victoriaflb/G1_clone) • [Pokédex](https://github.com/victoriaflb/POKEDEX) |
+
+---
+
+## 🎓 Formação
+
+| Formação | Instituição | Status |
+| :-- | :-- | :-- |
+| **MBA em Engenharia e Ciência de Dados** | UNIESP | Em andamento — conclusão em 2027 |
+| **Análise e Desenvolvimento de Sistemas** | UNIPÊ | Concluída em 2024 |
+
+---
+
+## 📈 Estatísticas do GitHub
+
+<div align="center">
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" alt="Cartão com detalhes do perfil de victoriaflb no GitHub">
+  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais usadas por victoriaflb no GitHub">
 </div>
 
 ---
 
-## Sobre mim
+## 📫 Contato
 
-Sou formada em **Análise e Desenvolvimento de Sistemas pela UNIPÊ (2024)** e estou cursando **MBA em Engenharia e Ciência de Dados na UNIESP**, com conclusão prevista para 2027.
+<p align="center">
+  <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
+  </a>
+</p>
 
-Estou em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Busco oportunidades **júnior ou de estágio** em dados — remotas em todo o Brasil ou presenciais/híbridas em João Pessoa.
-
-Inglês intermediário/técnico, em curso no CNA.
-
-## Projetos em destaque
-
-### 🏅 Pipeline Medalhão — League of Legends Ranked Matches
-Pipeline de dados de ponta a ponta com arquitetura **Bronze / Silver / Gold** sobre uma base de partidas ranqueadas de League of Legends (mais de 1,8 milhão de registros de participantes), utilizando **Apache Spark / PySpark, MinIO e Parquet**. Inclui schemas explícitos, testes de qualidade de dados, quarentena de registros inconsistentes e camadas analíticas para responder perguntas de negócio sobre desempenho de campeões e fatores de vitória.
-
-➡️ [victoriaflb/medalhao-lol-ranked-matches](https://github.com/victoriaflb/medalhao-lol-ranked-matches)
-
-### 📊 Bootcamp Amazing Data Intelligence
-Projeto de entrega da pós-graduação (MBA em Engenharia e Ciência de Dados), com análise de dados em **Jupyter Notebook**.
-
-➡️ [victoriaflb/bootcamp-amazing-data-intelligence](https://github.com/victoriaflb/bootcamp-amazing-data-intelligence)
-
-### 🛡️ Incidente B — Alta disponibilidade e réplicas (DBaaS)
-Cenário de **failover de PostgreSQL após ransomware**, com medição de **RTO e RPO**, utilizando Docker.
-
-➡️ [victoriaflb/incidente-B](https://github.com/victoriaflb/incidente-B)
-
-## Tecnologias
-
-**Dados e engenharia de dados**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-
-**Bancos de dados**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Ferramentas e desenvolvimento**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-## Formação
-
-- 🎓 **MBA em Engenharia e Ciência de Dados** — UNIESP *(em andamento, conclusão em 2027)*
-- 🎓 **Análise e Desenvolvimento de Sistemas** — UNIPÊ *(2024)*
-
-## Contato
-
-- 💼 LinkedIn: [Maria Victória Farias](https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261)
-- 🐙 GitHub: [@victoriaflb](https://github.com/victoriaflb)
-
-<div align="center">
-
-![Linguagens mais usadas](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight)
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:5B21B6,100:1E1038&height=120&section=footer" width="100%" alt="Rodapé ilustrado com ondas em degradê roxo">
+</p>
