@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="46" viewBox="0 0 300 46" role="img" aria-label="LinkedIn Maria Victória Farias">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="298" height="44" rx="22" fill="url(#g)"/>
+  <rect x="1" y="1" width="298" height="44" rx="22" fill="none" stroke="#7DD3FC" stroke-opacity="0.65"/>
+  <rect x="18" y="11" width="24" height="24" rx="5" fill="#FFFFFF"/>
+  <text x="30" y="29" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#2563EB">in</text>
+  <text x="168" y="29" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" letter-spacing="0.3">Maria Victória Farias</text>
+</svg>
