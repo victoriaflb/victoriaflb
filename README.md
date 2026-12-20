@@ -1,68 +1,79 @@
-<h1 align="center"> Olá! eu sou a Victória  <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"></h1>
+<div align="center">
 
+# Maria Victória Farias
 
-<div style="displax:flex; flex-direction: row;justify-content: space-between; gap:1rem">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" />
-<img align="right" height="400em" src="https://gist.githubusercontent.com/victoriaflb/3b3695c75f64f60274a08c483b4b1a0f/raw/f751fa7844d27ce5989bac638b8526b57b6ed0e8/cardgengar.svg" style="display: flex; justify-content: center; float: right;">
+### Ciência de Dados · Engenharia de Dados · Bancos de Dados
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victoriaflb)
+
+📍 João Pessoa — PB, Brasil
+
 </div>
 
+---
 
+## Sobre mim
 
+Sou formada em **Análise e Desenvolvimento de Sistemas pela UNIPÊ (2024)** e estou cursando **MBA em Engenharia e Ciência de Dados na UNIESP**, com conclusão prevista para 2027.
 
+Estou em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Busco oportunidades **júnior ou de estágio** em dados — remotas em todo o Brasil ou presenciais/híbridas em João Pessoa.
 
-<div style="displax:flex; flex-direction: row;justify-content: space-between; gap:1rem">
-  <img height="130em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight"/>
-  <img height="130em" src="https://custom-doodle.com/wp-content/uploads/doodle/howls-moving-castle-cute-calcifer/howls-moving-castle-cute-calcifer-doodle.gif"/>
-  
+Inglês intermediário/técnico, em curso no CNA.
+
+## Projetos em destaque
+
+### 🏅 Pipeline Medalhão — League of Legends Ranked Matches
+Pipeline de dados de ponta a ponta com arquitetura **Bronze / Silver / Gold** sobre uma base de partidas ranqueadas de League of Legends (mais de 1,8 milhão de registros de participantes), utilizando **Apache Spark / PySpark, MinIO e Parquet**. Inclui schemas explícitos, testes de qualidade de dados, quarentena de registros inconsistentes e camadas analíticas para responder perguntas de negócio sobre desempenho de campeões e fatores de vitória.
+
+➡️ [victoriaflb/medalhao-lol-ranked-matches](https://github.com/victoriaflb/medalhao-lol-ranked-matches)
+
+### 📊 Bootcamp Amazing Data Intelligence
+Projeto de entrega da pós-graduação (MBA em Engenharia e Ciência de Dados), com análise de dados em **Jupyter Notebook**.
+
+➡️ [victoriaflb/bootcamp-amazing-data-intelligence](https://github.com/victoriaflb/bootcamp-amazing-data-intelligence)
+
+### 🛡️ Incidente B — Alta disponibilidade e réplicas (DBaaS)
+Cenário de **failover de PostgreSQL após ransomware**, com medição de **RTO e RPO**, utilizando Docker.
+
+➡️ [victoriaflb/incidente-B](https://github.com/victoriaflb/incidente-B)
+
+## Tecnologias
+
+**Dados e engenharia de dados**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
+
+**Bancos de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Ferramentas e desenvolvimento**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+## Formação
+
+- 🎓 **MBA em Engenharia e Ciência de Dados** — UNIESP *(em andamento, conclusão em 2027)*
+- 🎓 **Análise e Desenvolvimento de Sistemas** — UNIPÊ *(2024)*
+
+## Contato
+
+- 💼 LinkedIn: [Maria Victória Farias](https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261)
+- 🐙 GitHub: [@victoriaflb](https://github.com/victoriaflb)
+
+<div align="center">
+
+![Linguagens mais usadas](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight)
+
 </div>
-
-
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/elsacomunista#6462)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/victoriavector_?igshid=YmMyMTA2M2Y=)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victoriaflb)
-
-<br>
-<br>
-<br>
-<br>
-<h1 align="center">Tecnologias que eu uso no meu dia:</h1> 
-
-<div align="center"  style="display:flex; justify-content: center; height="30"; width="40"><br>
-   <img alt="html5" height="40"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-   <img alt="css"   height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-   <img alt="javascript" height="40" src="https://gist.githubusercontent.com/victoriaflb/9d2bd432bcd753a047f903c917fb8803/raw/d183ace5483667c8bbe87939ec54726f6210e997/js.svg">
-   <img alt="React" height="40" src="https://gist.githubusercontent.com/victoriaflb/ea91243f5a81b6096bcb93a59abb4339/raw/77edcb5538e945f675ee09ea7b8533a21157cf69/react.svg">
-  <img alt="MySQL" height="40" src="https://gist.githubusercontent.com/victoriaflb/a792cf2ab65a30b91cfda36f9010c873/raw/1457b20b3d60900100ab5a7d56a5c2fe9a983a62/mysql.svg">
-   <img alt="pyhton" height="40"  src="https://gist.githubusercontent.com/victoriaflb/41665548fd3126bfd554fa00c8a678c6/raw/e9a33588248f3b4c45f3b327e060aed41b742a3c/python.svg">
-   <img alt="github" height="40"  src="https://gist.githubusercontent.com/victoriaflb/97efd83c87833da6515ad7af12a2eabb/raw/2b31cc77e8fdd142b8875f13b0de1be49e367978/github.svg">
-   <img alt="codepen.io" height="40"  src="https://gist.githubusercontent.com/victoriaflb/0b500398755a3bacf45aaff7e7b17bfd/raw/f12bdff7c0f22fbdb98e35eeae996f6ed0a7fc9c/codepen.svg">
-   <img alt="figma" height="40"  src="https://gist.githubusercontent.com/victoriaflb/7ba7929d69bbe856319f34c6a1851ae1/raw/596b872f28dc0dc79d9d2cdb7856dd90225fc831/figma.svg">
-   <img alt="php" height="40"  src="https://gist.githubusercontent.com/victoriaflb/f73a74d5d1c973961e653c934afda78e/raw/b7bb0cc13eb73d372c9200f5f0c4a16ba0196e67/php.svg">
-  <img alt="linux" height="40" src="https://gist.githubusercontent.com/victoriaflb/ae6d81fe72aecd3ca824fce7504154c1/raw/20fa99aba7815480279fd6f0da2d47b8b222cb9f/linux2.svg">
-    <img alt="java" height="40" src="https://gist.githubusercontent.com/victoriaflb/77b5480d04dca4522ce33ac7d533c346/raw/f564163d4c10c5669788e38366c889175f2cc4fe/java.svg">
-    <img alt="flutter" height="40" src="https://gist.githubusercontent.com/victoriaflb/7d947a608e5004df3b0e47d28f52db83/raw/1d72e5b0cd8eaa6933a788c2c53a171106b8e52e/flutter.svg">
-
-
-
-  
-  <img height="50" src="https://i.pinimg.com/originals/4f/d0/c0/4fd0c049c173c9beb5a0101a84deb6f9.gif">
-  
-
-
-  
-
-
-        
-</div>
-
-<br>
-<br>
-<br>
-
-<img style="width:500rem" src="https://i.pinimg.com/originals/bd/8f/2e/bd8f2e858fc5710aa660623934e7be58.gif">
-
-
-
