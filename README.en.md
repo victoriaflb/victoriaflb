@@ -25,9 +25,6 @@
   </a>
 </p>
 
-<p align="center">
-  📍 João Pessoa, Paraíba, Brazil &nbsp;•&nbsp; 🎯 <b>Junior Data</b> and <b>Data Internship</b> roles — remote across Brazil or on-site/hybrid in João Pessoa
-</p>
 
 
 ---

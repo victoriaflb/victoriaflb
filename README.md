@@ -25,9 +25,6 @@
   </a>
 </p>
 
-<p align="center">
-  📍 João Pessoa, Paraíba, Brasil &nbsp;•&nbsp; 🎯 Vagas de <b>Dados Júnior</b> e <b>Estágio em Dados</b> — remoto em todo o Brasil ou presencial/híbrido em João Pessoa
-</p>
 
 
 ---
