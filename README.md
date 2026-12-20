@@ -136,6 +136,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 | :-- | :-- | :-- |
 | **MBA em Engenharia e Ciência de Dados** | UNIESP | Em andamento — conclusão em 2027 |
 | **Análise e Desenvolvimento de Sistemas** | UNIPÊ | Concluída em 2024 |
+| **Biomedicina** | UNIPÊ | Concluída em 2022 |
 
 ---
 

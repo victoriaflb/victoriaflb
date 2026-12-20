@@ -136,6 +136,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
 | :-- | :-- | :-- |
 | **MBA in Data Engineering and Data Science** | UNIESP | In progress — completion in 2027 |
 | **Systems Analysis and Development** | UNIPÊ | Completed in 2024 |
+| **Biomedicine** | UNIPÊ | Completed in 2022 |
 
 ---
 
