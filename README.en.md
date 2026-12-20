@@ -81,7 +81,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <p>End-to-end data pipeline over <b>League of Legends</b> ranked matches (more than <b>1.8 million</b> participant records), from raw data ingestion to analytical tables answering business questions about champion performance and victory factors.</p>
       <p><b>Technical highlights:</b> <b>Bronze / Silver / Gold</b> architecture, <code>PySpark</code>, <code>MinIO</code>, <code>Parquet</code>, explicit schemas, quality tests blocking publication and quarantine of incomplete matches.</p>
       <p>
-        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="https://img.shields.io/badge/View_code-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View code"></a>
+        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -89,7 +89,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <p><b>High availability and replicas (DBaaS)</b> scenario: <b>PostgreSQL</b> failover after a ransomware attack, measuring <b>RTO</b> (recovery time) and <b>RPO</b> (maximum data loss).</p>
       <p><b>Technical highlights:</b> replication, disaster recovery strategy and a containerised environment with <code>Docker</code>.</p>
       <p>
-        <a href="https://github.com/victoriaflb/incidente-B"><img src="https://img.shields.io/badge/View_code-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View code"></a>
+        <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
     </td>
   </tr>
@@ -99,7 +99,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <p>Graduate project for the <b>Data Engineering and Data Science</b> MBA, with data analysis developed in <b>Jupyter Notebook</b>.</p>
       <p><b>Technical highlights:</b> data exploration and analysis in <code>Python</code> with documented notebooks.</p>
       <p>
-        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="https://img.shields.io/badge/View_code-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View code"></a>
+        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -107,7 +107,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <p>Final project for the <b>Mobile Device Programming</b> course: a movie catalogue app built with <b>Dart/Flutter</b>.</p>
       <p><b>Technical highlights:</b> cross-platform mobile development and data consumption in an app.</p>
       <p>
-        <a href="https://github.com/victoriaflb/caixadefilmes"><img src="https://img.shields.io/badge/View_code-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View code"></a>
+        <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
     </td>
   </tr>
