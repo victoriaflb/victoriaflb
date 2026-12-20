@@ -29,6 +29,12 @@
   📍 João Pessoa, Paraíba, Brazil &nbsp;•&nbsp; 🎯 <b>Junior Data</b> and <b>Data Internship</b> roles — remote across Brazil or on-site/hybrid in João Pessoa
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=victoriaflb&label=Profile+views&color=7C3AED&style=flat-square" alt="Profile views counter">
+  <img src="https://img.shields.io/github/followers/victoriaflb?label=Followers&style=flat-square&color=7C3AED&logo=github" alt="GitHub followers">
+  <img src="https://img.shields.io/badge/Status-Open_to_opportunities-22C55E?style=flat-square" alt="Open to opportunities">
+</p>
+
 ---
 
 ## 👩🏻‍💻 About me
@@ -136,8 +142,20 @@ I am transitioning into the data field, focusing on **data engineering and data 
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" alt="Card with victoriaflb GitHub profile details">
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight" alt="Most used languages by victoriaflb on GitHub">
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=victoriaflb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="victoriaflb general GitHub stats">
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Most used languages by victoriaflb on GitHub">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=victoriaflb&theme=tokyonight&hide_border=true" alt="victoriaflb GitHub contribution streak">
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victoriaflb&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="victoriaflb contribution activity graph">
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=victoriaflb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="victoriaflb GitHub profile trophies">
 </div>
 
 ---

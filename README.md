@@ -29,6 +29,12 @@
   📍 João Pessoa, Paraíba, Brasil &nbsp;•&nbsp; 🎯 Vagas de <b>Dados Júnior</b> e <b>Estágio em Dados</b> — remoto em todo o Brasil ou presencial/híbrido em João Pessoa
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=victoriaflb&label=Visitas+ao+perfil&color=7C3AED&style=flat-square" alt="Contador de visitas ao perfil">
+  <img src="https://img.shields.io/github/followers/victoriaflb?label=Seguidores&style=flat-square&color=7C3AED&logo=github" alt="Seguidores no GitHub">
+  <img src="https://img.shields.io/badge/Status-Aberta_a_oportunidades-22C55E?style=flat-square" alt="Aberta a oportunidades">
+</p>
+
 ---
 
 ## 👩🏻‍💻 Sobre mim
@@ -136,8 +142,20 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 ## 📈 Estatísticas do GitHub
 
 <div align="center">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" alt="Cartão com detalhes do perfil de victoriaflb no GitHub">
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais usadas por victoriaflb no GitHub">
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=victoriaflb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas gerais de victoriaflb no GitHub">
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por victoriaflb no GitHub">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=victoriaflb&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de victoriaflb no GitHub">
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victoriaflb&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Gráfico de atividade de contribuições de victoriaflb">
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=victoriaflb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Troféus do perfil de victoriaflb no GitHub">
 </div>
 
 ---
