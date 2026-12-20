@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
   </a>
   &nbsp;
   <a href="https://github.com/victoriaflb" target="_blank" rel="noopener noreferrer">
@@ -144,7 +144,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Acesse o perfil de Maria Victória Farias no LinkedIn">
   </a>
 </p>
 
