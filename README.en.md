@@ -134,6 +134,8 @@ I am transitioning into the data field, focusing on **data engineering and data 
   <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Maria_Victória_Farias-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visit Maria Victória Farias on LinkedIn">
   </a>
+  &nbsp;
+  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/email.svg" alt="victoriadevnginx@hotmail.com" height="42"></a>
 </p>
 
 <p align="center">
