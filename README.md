@@ -8,11 +8,11 @@
 
 <!-- CABEÇALHO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1038,50:5B21B6,100:8B5CF6&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ci%C3%AAncia%20de%20Dados%20%C2%B7%20Engenharia%20de%20Dados&descAlignY=60&descSize=20" width="100%" alt="Banner ilustrado com ondas em degradê roxo exibindo o título: Maria Victória Farias, Ciência de Dados e Engenharia de Dados">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E3A,50:1D4ED8,100:38BDF8&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ci%C3%AAncia%20de%20Dados%20%C2%B7%20Engenharia%20de%20Dados&descAlignY=60&descSize=20" width="100%" alt="Banner ilustrado com ondas em degradê azul exibindo o título: Maria Victória Farias, Ciência de Dados e Engenharia de Dados">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Engenharia+e+Ci%C3%AAncia+de+Dados;Python+%7C+SQL+%7C+Apache+Spark;Pipelines+Bronze+%2F+Silver+%2F+Gold;Em+busca+de+oportunidade+J%C3%BAnior+ou+Est%C3%A1gio+em+Dados" alt="Texto digitado animado: Engenharia e Ciência de Dados, Python, SQL e Apache Spark, pipelines Bronze, Silver e Gold, em busca de oportunidade Júnior ou Estágio em Dados">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Engenharia+e+Ci%C3%AAncia+de+Dados;Python+%7C+SQL+%7C+Apache+Spark;Pipelines+Bronze+%2F+Silver+%2F+Gold;Em+busca+de+oportunidade+J%C3%BAnior+ou+Est%C3%A1gio+em+Dados" alt="Texto digitado animado: Engenharia e Ciência de Dados, Python, SQL e Apache Spark, pipelines Bronze, Silver e Gold, em busca de oportunidade Júnior ou Estágio em Dados">
 </p>
 
 <p align="center">
@@ -169,5 +169,5 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:5B21B6,100:1E1038&height=120&section=footer" width="100%" alt="Rodapé ilustrado com ondas em degradê roxo">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0B1E3A&height=120&section=footer" width="100%" alt="Rodapé ilustrado com ondas em degradê azul">
 </p>

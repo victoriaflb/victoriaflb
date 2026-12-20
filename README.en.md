@@ -8,11 +8,11 @@
 
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1038,50:5B21B6,100:8B5CF6&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Data%20Engineering&descAlignY=60&descSize=20" width="100%" alt="Illustrated banner with purple gradient waves showing the title: Maria Victória Farias, Data Science and Data Engineering">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E3A,50:1D4ED8,100:38BDF8&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Data%20Engineering&descAlignY=60&descSize=20" width="100%" alt="Illustrated banner with blue gradient waves showing the title: Maria Victória Farias, Data Science and Data Engineering">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
 </p>
 
 <p align="center">
@@ -169,5 +169,5 @@ I am transitioning into the data field, focusing on **data engineering and data 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:5B21B6,100:1E1038&height=120&section=footer" width="100%" alt="Illustrated footer with purple gradient waves">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0B1E3A&height=120&section=footer" width="100%" alt="Illustrated footer with blue gradient waves">
 </p>
