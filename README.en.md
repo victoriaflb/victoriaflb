@@ -29,11 +29,6 @@
   📍 João Pessoa, Paraíba, Brazil &nbsp;•&nbsp; 🎯 <b>Junior Data</b> and <b>Data Internship</b> roles — remote across Brazil or on-site/hybrid in João Pessoa
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=victoriaflb&label=Profile+views&color=7C3AED&style=flat-square" alt="Profile views counter">
-  <img src="https://img.shields.io/github/followers/victoriaflb?label=Followers&style=flat-square&color=7C3AED&logo=github" alt="GitHub followers">
-  <img src="https://img.shields.io/badge/Status-Open_to_opportunities-22C55E?style=flat-square" alt="Open to opportunities">
-</p>
 
 ---
 

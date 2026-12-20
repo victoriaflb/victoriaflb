@@ -29,11 +29,6 @@
   📍 João Pessoa, Paraíba, Brasil &nbsp;•&nbsp; 🎯 Vagas de <b>Dados Júnior</b> e <b>Estágio em Dados</b> — remoto em todo o Brasil ou presencial/híbrido em João Pessoa
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=victoriaflb&label=Visitas+ao+perfil&color=7C3AED&style=flat-square" alt="Contador de visitas ao perfil">
-  <img src="https://img.shields.io/github/followers/victoriaflb?label=Seguidores&style=flat-square&color=7C3AED&logo=github" alt="Seguidores no GitHub">
-  <img src="https://img.shields.io/badge/Status-Aberta_a_oportunidades-22C55E?style=flat-square" alt="Aberta a oportunidades">
-</p>
 
 ---
 
