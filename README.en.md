@@ -142,20 +142,21 @@ I am transitioning into the data field, focusing on **data engineering and data 
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=victoriaflb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="victoriaflb general GitHub stats">
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=victoriaflb&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Most used languages by victoriaflb on GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" width="100%" alt="victoriaflb GitHub profile details">
+</div>
+
+<div align="center">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=victoriaflb&theme=github_dark" alt="victoriaflb repositories per language">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victoriaflb&theme=github_dark" alt="victoriaflb most committed languages">
+</div>
+
+<div align="center">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=victoriaflb&theme=github_dark" alt="victoriaflb GitHub stats">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=victoriaflb&theme=github_dark&utcOffset=-3" alt="victoriaflb most productive hours on GitHub">
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=victoriaflb&theme=tokyonight&hide_border=true" alt="victoriaflb GitHub contribution streak">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victoriaflb&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="victoriaflb contribution activity graph">
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=victoriaflb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="victoriaflb GitHub profile trophies">
 </div>
 
 ---
