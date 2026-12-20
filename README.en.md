@@ -139,24 +139,10 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 ---
 
-## 📈 GitHub Stats
+## 🐍 Contributions
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" width="100%" alt="victoriaflb GitHub profile details">
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=victoriaflb&theme=github_dark" alt="victoriaflb repositories per language">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victoriaflb&theme=github_dark" alt="victoriaflb most committed languages">
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=victoriaflb&theme=github_dark" alt="victoriaflb GitHub stats">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=victoriaflb&theme=github_dark&utcOffset=-3" alt="victoriaflb most productive hours on GitHub">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=victoriaflb&theme=tokyonight&hide_border=true" alt="victoriaflb GitHub contribution streak">
+  <img alt="Snake animation eating victoriaflb GitHub contributions" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=tokyonight" width="100%">
 </div>
 
 ---

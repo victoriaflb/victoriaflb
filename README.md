@@ -139,24 +139,10 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-## 📈 Estatísticas do GitHub
+## 🐍 Contribuições
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=victoriaflb&theme=github_dark" width="100%" alt="Detalhes do perfil de victoriaflb no GitHub">
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=victoriaflb&theme=github_dark" alt="Repositórios por linguagem de victoriaflb">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victoriaflb&theme=github_dark" alt="Linguagens mais usadas nos commits de victoriaflb">
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=victoriaflb&theme=github_dark" alt="Estatísticas de victoriaflb no GitHub">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=victoriaflb&theme=github_dark&utcOffset=-3" alt="Horários mais produtivos de victoriaflb no GitHub">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=victoriaflb&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de victoriaflb no GitHub">
+  <img alt="Animação de cobrinha comendo as contribuições de victoriaflb no GitHub" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=tokyonight" width="100%">
 </div>
 
 ---
