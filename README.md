@@ -33,10 +33,6 @@
 
 Sou profissional em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.
 
-- 🎓 **Base técnica:** Análise e Desenvolvimento de Sistemas (UNIPÊ, 2024).
-
-- 📚 **Formação contínua:** MBA em Engenharia e Ciência de Dados (UNIESP), com conclusão prevista para 2027.
-
 - 🏗️ **Diferencial em Engenharia de Dados:** pipelines na arquitetura **Medalhão (Bronze / Silver / Gold)** com Apache Spark/PySpark, schemas explícitos, testes de qualidade antes da publicação da camada Gold e quarentena de registros inconsistentes — sem exclusão silenciosa de dados.
 
 - 🗄️ **Bancos de dados:** modelagem relacional e SQL em PostgreSQL e MySQL, incluindo cenários de alta disponibilidade, réplicas e failover.
