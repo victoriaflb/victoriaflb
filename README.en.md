@@ -33,10 +33,6 @@
 
 I am transitioning into the data field, focusing on **data engineering and data science**: building pipelines, data modelling and quality, relational databases and exploratory analysis. I publish my projects as open source with documented technical decisions.
 
-- 🏗️ **Data engineering highlight:** pipelines using the **Medallion architecture (Bronze / Silver / Gold)** with Apache Spark/PySpark, explicit schemas, data quality tests before publishing the Gold layer and quarantine of inconsistent records — no silent data deletion.
-
-- 🗄️ **Databases:** relational modelling and SQL in PostgreSQL and MySQL, including high availability, replicas and failover scenarios.
-
 - 🌎 **English:** intermediate/technical, currently studying at CNA.
 
 ---
