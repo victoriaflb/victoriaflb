@@ -29,9 +29,7 @@
 
 <p align="center"><img src="./assets/unidade-1-en.svg" width="100%" alt="Unit 1"></p>
 
-I am transitioning into the data field, focusing on **data engineering and data science**: building pipelines, data modelling and quality, relational databases and exploratory analysis. I publish my projects as open source with documented technical decisions.
-
-- 🌎 **English:** intermediate/technical, currently studying at CNA.
+<p align="center"><img src="./assets/sobre-mim-v1-en.svg" width="100%" alt="About me"></p>
 
 ---
 
@@ -43,14 +41,16 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 <br>
 
-| Area | What I use |
-| :-- | :-- |
-| **Data Engineering** | Medallion architecture (Bronze/Silver/Gold), Apache Spark / PySpark, MinIO (object storage), Parquet, explicit schemas and data quality tests |
-| **Data Science and Analysis** | Python, Jupyter Notebook, exploratory analysis and business questions answered from the Gold layer |
-| **Databases** | PostgreSQL and MySQL: relational modelling, SQL, replicas, high availability and failover (RTO/RPO measurement) |
-| **Version Control & Tools** | Git, GitHub, Docker and Linux |
-| **Development Background** | Java, JavaScript, HTML/CSS and Flutter |
-| **Currently Studying** | Data Engineering and Data Science (MBA — UNIESP) and English (CNA) |
+<p align="center">
+  <img src="./assets/tech-engenharia-v1-en.svg" width="49%" alt="Data Engineering">
+  <img src="./assets/tech-ciencia-v1-en.svg" width="49%" alt="Data Science and Analysis">
+  <br><br>
+  <img src="./assets/tech-bancos-v1-en.svg" width="49%" alt="Databases">
+  <img src="./assets/tech-versionamento-v1-en.svg" width="49%" alt="Version Control and Tools">
+  <br><br>
+  <img src="./assets/tech-desenvolvimento-v1-en.svg" width="49%" alt="Development Background">
+  <img src="./assets/tech-estudo-v1-en.svg" width="49%" alt="Currently Studying">
+</p>
 
 ---
 

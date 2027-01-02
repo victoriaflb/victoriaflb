@@ -29,9 +29,7 @@
 
 <p align="center"><img src="./assets/unidade-1-pt.svg" width="100%" alt="Unidade 1"></p>
 
-Sou profissional em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.
-
-- 🌎 **Inglês:** intermediário/técnico, em curso no CNA.
+<p align="center"><img src="./assets/sobre-mim-v1-pt.svg" width="100%" alt="Sobre mim"></p>
 
 ---
 
@@ -43,14 +41,16 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 <br>
 
-| Área | O que utilizo |
-| :-- | :-- |
-| **Engenharia de Dados** | Arquitetura Medalhão (Bronze/Silver/Gold), Apache Spark / PySpark, MinIO (armazenamento de objetos), Parquet, schemas explícitos e testes de qualidade de dados |
-| **Ciência e Análise de Dados** | Python, Jupyter Notebook, análise exploratória e perguntas de negócio respondidas a partir da camada Gold |
-| **Bancos de Dados** | PostgreSQL e MySQL: modelagem relacional, SQL, réplicas, alta disponibilidade e failover (medição de RTO/RPO) |
-| **Versionamento & Ferramentas** | Git, GitHub, Docker e Linux |
-| **Base de Desenvolvimento** | Java, JavaScript, HTML/CSS e Flutter |
-| **Em estudo ativo** | Engenharia e Ciência de Dados (MBA — UNIESP) e inglês (CNA) |
+<p align="center">
+  <img src="./assets/tech-engenharia-v1-pt.svg" width="49%" alt="Engenharia de Dados">
+  <img src="./assets/tech-ciencia-v1-pt.svg" width="49%" alt="Ciência e Análise de Dados">
+  <br><br>
+  <img src="./assets/tech-bancos-v1-pt.svg" width="49%" alt="Bancos de Dados">
+  <img src="./assets/tech-versionamento-v1-pt.svg" width="49%" alt="Versionamento e Ferramentas">
+  <br><br>
+  <img src="./assets/tech-desenvolvimento-v1-pt.svg" width="49%" alt="Base de Desenvolvimento">
+  <img src="./assets/tech-estudo-v1-pt.svg" width="49%" alt="Em estudo ativo">
+</p>
 
 ---
 
