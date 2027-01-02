@@ -8,7 +8,7 @@
 
 <!-- HERO -->
 <p align="center">
-  <img src="./assets/hero-v2-en.svg" width="100%" alt="Maria Victória Farias, Data Science and Data Engineering. Bandana owl mascot saying: Ready to level up in data?">
+  <img src="./assets/hero-v3-en.svg" width="100%" alt="Maria Victória Farias, Data Science and Data Engineering. Bandana owl mascot saying: Ready to level up in data?">
 </p>
 
 <p align="center">
