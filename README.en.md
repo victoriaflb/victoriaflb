@@ -1,18 +1,24 @@
 <p align="right"><b>Language:</b></p>
 <p align="right">
   <a href="./README.md">
-    <img src="https://img.shields.io/badge/🇧🇷%20Português-BR-0F7727?style=for-the-badge" alt="Read this profile in Brazilian Portuguese">
+    <img src="https://img.shields.io/badge/🇧🇷%20Português-BR-58CC02?style=for-the-badge" alt="Read this profile in Brazilian Portuguese">
   </a>
-  <img src="https://img.shields.io/badge/🇺🇸%20English-US-8B0000?style=for-the-badge" alt="English, current profile language">
+  <img src="https://img.shields.io/badge/🇺🇸%20English-US-1CB0F6?style=for-the-badge" alt="English, current profile language">
 </p>
 
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E3A,50:1D4ED8,100:38BDF8&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Data%20Engineering&descAlignY=60&descSize=20" width="100%" alt="Illustrated banner with blue gradient waves showing the title: Maria Victória Farias, Data Science and Data Engineering">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:46A302,50:58CC02,100:89E219&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Data%20Engineering&descAlignY=60&descSize=20" width="100%" alt="Illustrated banner with green gradient waves showing the title: Maria Victória Farias, Data Science and Data Engineering">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
+  <img src="./assets/coruja.svg" width="190" alt="Green owl mascot with a black paisley bandana, brown curls, round glasses, a gold ring near its beak, silver earrings and a bead necklace">
+</p>
+
+<p align="center"><b>🦉 Ready to level up in data?</b></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=20&duration=2800&pause=900&color=58CC02&center=true&vCenter=true&width=850&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
 </p>
 
 <p align="center">
@@ -25,6 +31,8 @@
 
 ---
 
+<p align="center"><img src="https://img.shields.io/badge/Unit%201%20%C2%B7%20About%20me-58CC02?style=for-the-badge" alt="Unit 1: About me"></p>
+
 ## 👩🏻‍💻 About me
 
 I am transitioning into the data field, focusing on **data engineering and data science**: building pipelines, data modelling and quality, relational databases and exploratory analysis. I publish my projects as open source with documented technical decisions.
@@ -32,6 +40,8 @@ I am transitioning into the data field, focusing on **data engineering and data 
 - 🌎 **English:** intermediate/technical, currently studying at CNA.
 
 ---
+
+<p align="center"><img src="https://img.shields.io/badge/Unit%202%20%C2%B7%20Technologies%20and%20Tools-1CB0F6?style=for-the-badge" alt="Unit 2: Technologies and Tools"></p>
 
 ## 🛠️ Technologies and Tools
 
@@ -52,6 +62,8 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 ---
 
+<p align="center"><img src="https://img.shields.io/badge/Unit%203%20%C2%B7%20Featured%20Projects-CE82FF?style=for-the-badge" alt="Unit 3: Featured Projects"></p>
+
 ## 🌟 Featured Projects
 
 <table>
@@ -60,6 +72,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <h3>🏅 Medallion Pipeline — League of Legends</h3>
       <p>End-to-end data pipeline over <b>League of Legends</b> ranked matches (more than <b>1.8 million</b> participant records), from raw data ingestion to analytical tables answering business questions about champion performance and victory factors.</p>
       <p><b>Technical highlights:</b> <b>Bronze / Silver / Gold</b> architecture, <code>PySpark</code>, <code>MinIO</code>, <code>Parquet</code>, explicit schemas, quality tests blocking publication and quarantine of incomplete matches.</p>
+      <p><img src="./assets/progress-en-medalhao.svg" width="300" alt="Completed lesson progress bar"></p>
       <p>
         <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
@@ -68,6 +81,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <h3>🛡️ Incident B — PostgreSQL Failover</h3>
       <p><b>High availability and replicas (DBaaS)</b> scenario: <b>PostgreSQL</b> failover after a ransomware attack, measuring <b>RTO</b> (recovery time) and <b>RPO</b> (maximum data loss).</p>
       <p><b>Technical highlights:</b> replication, disaster recovery strategy and a containerised environment with <code>Docker</code>.</p>
+      <p><img src="./assets/progress-en-incidente.svg" width="300" alt="Completed lesson progress bar"></p>
       <p>
         <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
@@ -78,6 +92,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <h3>📊 Bootcamp Amazing Data Intelligence</h3>
       <p>Graduate project for the <b>Data Engineering and Data Science</b> MBA, with data analysis developed in <b>Jupyter Notebook</b>.</p>
       <p><b>Technical highlights:</b> data exploration and analysis in <code>Python</code> with documented notebooks.</p>
+      <p><img src="./assets/progress-en-bootcamp.svg" width="300" alt="Completed lesson progress bar"></p>
       <p>
         <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
@@ -86,6 +101,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
       <h3>🎬 Caixa de Filmes (Movie Box)</h3>
       <p>Final project for the <b>Mobile Device Programming</b> course: a movie catalogue app built with <b>Dart/Flutter</b>.</p>
       <p><b>Technical highlights:</b> cross-platform mobile development and data consumption in an app.</p>
+      <p><img src="./assets/progress-en-caixa.svg" width="300" alt="Completed lesson progress bar"></p>
       <p>
         <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/view-code.svg" alt="View code" height="42"></a>
       </p>
@@ -94,6 +110,8 @@ I am transitioning into the data field, focusing on **data engineering and data 
 </table>
 
 ---
+
+<p align="center"><img src="https://img.shields.io/badge/Unit%204%20%C2%B7%20Where%20each%20skill%20shows%20up-FF9600?style=for-the-badge" alt="Unit 4: Where each skill shows up"></p>
 
 ## 🧩 Where each skill shows up
 
@@ -110,23 +128,29 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 ---
 
+<p align="center"><img src="https://img.shields.io/badge/Unit%205%20%C2%B7%20Education-58CC02?style=for-the-badge" alt="Unit 5: Education"></p>
+
 ## 🎓 Education
 
 | Degree | Institution | Status |
 | :-- | :-- | :-- |
-| **MBA in Data Engineering and Data Science** | UNIESP | In progress — completion in 2027 |
-| **Systems Analysis and Development** | UNIPÊ | Completed in 2024 |
-| **Biomedicine** | UNIPÊ | Completed in 2022 |
+| **MBA in Data Engineering and Data Science** | UNIESP | 🔒 In progress — completion in 2027 |
+| **Systems Analysis and Development** | UNIPÊ | ⭐ Completed in 2024 |
+| **Biomedicine** | UNIPÊ | ⭐ Completed in 2022 |
 
 ---
+
+<p align="center"><img src="https://img.shields.io/badge/Unit%206%20%C2%B7%20Contributions-1CB0F6?style=for-the-badge" alt="Unit 6: Contributions"></p>
 
 ## 🐍 Contributions
 
 <div align="center">
-  <img alt="Snake animation eating victoriaflb GitHub contributions" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=tokyonight" width="100%">
+  <img alt="Snake animation eating victoriaflb GitHub contributions" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=github" width="100%">
 </div>
 
 ---
+
+<p align="center"><img src="https://img.shields.io/badge/Unit%207%20%C2%B7%20Contact-FF4B4B?style=for-the-badge" alt="Unit 7: Contact"></p>
 
 ## 📫 Contact
 
@@ -139,5 +163,5 @@ I am transitioning into the data field, focusing on **data engineering and data 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0B1E3A&height=120&section=footer" width="100%" alt="Illustrated footer with blue gradient waves">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89E219,50:58CC02,100:46A302&height=120&section=footer" width="100%" alt="Illustrated footer with green gradient waves">
 </p>

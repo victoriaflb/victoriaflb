@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="34" viewBox="0 0 300 34" role="img" aria-label="LESSON COMPLETE · APP DELIVERED">
+  <text x="2" y="13" font-family="Nunito, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFC800">★</text>
+  <text x="20" y="13" font-family="Nunito, Arial, sans-serif" font-size="12" font-weight="700" fill="#777777">LESSON COMPLETE · APP DELIVERED</text>
+  <text x="298" y="13" text-anchor="end" font-family="Nunito, Arial, sans-serif" font-size="13" font-weight="800" fill="#FF4B4B">♥</text>
+  <rect x="0" y="19" width="300" height="13" rx="6.5" fill="#E5E5E5"/>
+  <rect x="3" y="22" width="292" height="7" rx="3.5" fill="#58CC02"/>
+</svg>
