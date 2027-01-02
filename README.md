@@ -29,7 +29,7 @@
 
 <p align="center"><img src="./assets/unidade-1-pt.svg" width="100%" alt="Unidade 1 — Sobre mim"></p>
 
-### Sou profissional em transição para a área de dados, com foco em engenharia e ciência de dados: construção de pipelines, modelagem e qualidade de dados, bancos relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.
+<h3 align="center">Sou profissional em transição para a área de dados, com foco em engenharia e ciência de dados: construção de pipelines, modelagem e qualidade de dados, bancos relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.</h3>
 
 ---
 
