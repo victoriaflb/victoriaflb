@@ -55,11 +55,11 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 <p align="center"><img src="./assets/unidade-3-pt.svg" width="100%" alt="Unidade 3"></p>
 
 <p align="center">
-  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v4-pt.svg" width="49%" alt="Pipeline Medalhão — League of Legends"></a>
-  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v4-pt.svg" width="49%" alt="Incidente B — Failover PostgreSQL"></a>
-  <br>
-  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v4-pt.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
-  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v4-pt.svg" width="49%" alt="Caixa de Filmes"></a>
+  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v5-pt.svg" width="49%" alt="Pipeline Medalhão — League of Legends"></a>
+  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v5-pt.svg" width="49%" alt="Incidente B — Failover PostgreSQL"></a>
+  <br><br>
+  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v5-pt.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
+  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v5-pt.svg" width="49%" alt="Caixa de Filmes"></a>
 </p>
 
 ---

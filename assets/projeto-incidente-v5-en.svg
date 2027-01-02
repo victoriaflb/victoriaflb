@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="550" viewBox="0 0 440 550" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="436" height="538" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="436" height="538" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<ellipse cx="58" cy="62" rx="38" ry="31" fill="#1899D6"/><ellipse cx="58" cy="55" rx="38" ry="31" fill="#1CB0F6"/><ellipse cx="46" cy="38" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/><g transform="translate(58,55)"><path d="M0 -20 L17 -13 V2 C17 13 9 19 0 23 C-9 19 -17 13 -17 2 V-13 Z" fill="#fff"/><path d="M-7 0 l5 5 10-11" stroke="#1CB0F6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="112" y="52" font-size="24" font-weight="800" fill="#FFFFFF">Incident B — PostgreSQL</text>
+<text x="112" y="82" font-size="24" font-weight="800" fill="#FFFFFF">Failover</text>
+<text x="28" y="128" font-size="16.5" font-weight="600" fill="#DCE6EC">High availability and replicas (DBaaS)</text>
+<text x="28" y="152" font-size="16.5" font-weight="600" fill="#DCE6EC">scenario: PostgreSQL failover after a</text>
+<text x="28" y="176" font-size="16.5" font-weight="600" fill="#DCE6EC">ransomware attack, measuring RTO</text>
+<text x="28" y="200" font-size="16.5" font-weight="600" fill="#DCE6EC">(recovery time) and RPO (maximum</text>
+<text x="28" y="224" font-size="16.5" font-weight="600" fill="#DCE6EC">data loss).</text>
+<text x="28" y="256" font-size="15" font-weight="800" letter-spacing="1.5" fill="#1CB0F6">TECHNICAL HIGHLIGHTS</text>
+<text x="28" y="282" font-size="16.5" font-weight="600" fill="#DCE6EC">Replication, disaster recovery strategy</text>
+<text x="28" y="306" font-size="16.5" font-weight="600" fill="#DCE6EC">and a containerised environment with</text>
+<text x="28" y="330" font-size="16.5" font-weight="600" fill="#DCE6EC">Docker.</text>
+<rect x="28" y="350" width="123" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="89.5" y="373" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">PostgreSQL</text>
+<rect x="161" y="350" width="85" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="203.5" y="373" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">Docker</text>
+<rect x="256" y="350" width="94" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="303.0" y="373" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">RTO/RPO</text>
+<path d="M40 396 l4.5 9 10 1.2 -7.3 6.8 2 9.8 -9.2-5 -9.2 5 2-9.8 -7.3-6.8 10-1.2Z" fill="#FFC800"/>
+<text x="60" y="414" font-size="12" font-weight="800" letter-spacing="0.5" fill="#8FA6B3">LESSON COMPLETE · FAILOVER MEASURED</text>
+<path d="M398 402 c-3-8-18-8-18 3 c0 8 10 13 18 19 c8-6 18-11 18-19 c0-11-15-11-18-3Z" fill="#FF4B4B"/>
+<rect x="28" y="430" width="384" height="18" rx="9" fill="#37464F"/><rect x="28" y="430" width="384" height="18" rx="9" fill="#58CC02"/><rect x="36" y="434" width="368" height="6" rx="3" fill="#FFFFFF" opacity=".35"/>
+<rect x="98" y="468" width="244" height="44" rx="16" fill="#46A302"/><rect x="98" y="462" width="244" height="44" rx="16" fill="#58CC02"/>
+<text x="208" y="495" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">VIEW CODE</text><path d="M292 488 h16 M302 481 l7 7 -7 7" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
