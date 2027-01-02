@@ -57,8 +57,6 @@
   <img src="./assets/tech-engenharia-v3-en.svg" width="100%" alt="Data Engineering">
   <img src="./assets/tech-ciencia-v3-en.svg" width="100%" alt="Data Science and Analysis">
   <img src="./assets/tech-bancos-v3-en.svg" width="100%" alt="Databases">
-  <img src="./assets/tech-versionamento-v3-en.svg" width="100%" alt="Version Control and Tools">
-  <img src="./assets/tech-desenvolvimento-v3-en.svg" width="100%" alt="Development Background">
   <img src="./assets/tech-estudo-v3-en.svg" width="100%" alt="Currently Studying">
 </p>
 

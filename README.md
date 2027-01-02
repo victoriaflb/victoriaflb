@@ -57,8 +57,6 @@
   <img src="./assets/tech-engenharia-v3-pt.svg" width="100%" alt="Engenharia de Dados">
   <img src="./assets/tech-ciencia-v3-pt.svg" width="100%" alt="Ciência e Análise de Dados">
   <img src="./assets/tech-bancos-v3-pt.svg" width="100%" alt="Bancos de Dados">
-  <img src="./assets/tech-versionamento-v3-pt.svg" width="100%" alt="Versionamento e Ferramentas">
-  <img src="./assets/tech-desenvolvimento-v3-pt.svg" width="100%" alt="Base de Desenvolvimento">
   <img src="./assets/tech-estudo-v3-pt.svg" width="100%" alt="Em estudo ativo">
 </p>
 
