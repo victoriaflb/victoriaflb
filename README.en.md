@@ -53,12 +53,14 @@
 
 <br>
 
-<p align="center">
-  <img src="./assets/tech-engenharia-v4-en.svg" width="100%" alt="Data Engineering">
-  <img src="./assets/tech-ciencia-v4-en.svg" width="100%" alt="Data Science and Analysis">
-  <img src="./assets/tech-bancos-v4-en.svg" width="100%" alt="Databases">
-  <img src="./assets/tech-estudo-v4-en.svg" width="100%" alt="Currently Studying">
-</p>
+| Area | What I use |
+| :-- | :-- |
+| **Data Engineering** | Medallion Architecture (Bronze/Silver/Gold), Apache Spark / PySpark, MinIO (object storage), Parquet, explicit schemas and data quality tests |
+| **Data Science and Analysis** | Python, Jupyter Notebook, exploratory analysis and business questions answered from the Gold layer |
+| **Databases** | PostgreSQL and MySQL: relational modeling, SQL, replicas, high availability and failover (RTO/RPO measurement) |
+| **Version Control & Tools** | Git, GitHub, Docker and Linux |
+| **Development Background** | Java, JavaScript, HTML/CSS and Flutter |
+| **Currently Studying** | Data Engineering and Science (MBA — UNIESP) and English (CNA) |
 
 ---
 

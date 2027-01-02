@@ -53,12 +53,14 @@
 
 <br>
 
-<p align="center">
-  <img src="./assets/tech-engenharia-v4-pt.svg" width="100%" alt="Engenharia de Dados">
-  <img src="./assets/tech-ciencia-v4-pt.svg" width="100%" alt="Ciência e Análise de Dados">
-  <img src="./assets/tech-bancos-v4-pt.svg" width="100%" alt="Bancos de Dados">
-  <img src="./assets/tech-estudo-v4-pt.svg" width="100%" alt="Em estudo ativo">
-</p>
+| Área | O que utilizo |
+| :-- | :-- |
+| **Engenharia de Dados** | Arquitetura Medalhão (Bronze/Silver/Gold), Apache Spark / PySpark, MinIO (armazenamento de objetos), Parquet, schemas explícitos e testes de qualidade de dados |
+| **Ciência e Análise de Dados** | Python, Jupyter Notebook, análise exploratória e perguntas de negócio respondidas a partir da camada Gold |
+| **Bancos de Dados** | PostgreSQL e MySQL: modelagem relacional, SQL, réplicas, alta disponibilidade e failover (medição de RTO/RPO) |
+| **Versionamento & Ferramentas** | Git, GitHub, Docker e Linux |
+| **Base de Desenvolvimento** | Java, JavaScript, HTML/CSS e Flutter |
+| **Em estudo ativo** | Engenharia e Ciência de Dados (MBA — UNIESP) e inglês (CNA) |
 
 ---
 
