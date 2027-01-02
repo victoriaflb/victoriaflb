@@ -57,26 +57,18 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/projeto-medalhao-v2-pt.svg" width="100%" alt="Pipeline Medalhão — League of Legends">
-      <br>
-      <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Pipeline Medalhão — League of Legends"></a>
+      <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v3-pt.svg" width="100%" alt="Pipeline Medalhão — League of Legends"></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/projeto-incidente-v2-pt.svg" width="100%" alt="Incidente B — Failover PostgreSQL">
-      <br>
-      <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Incidente B — Failover PostgreSQL"></a>
+      <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v3-pt.svg" width="100%" alt="Incidente B — Failover PostgreSQL"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/projeto-bootcamp-v2-pt.svg" width="100%" alt="Bootcamp Amazing Data Intelligence">
-      <br>
-      <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Bootcamp Amazing Data Intelligence"></a>
+      <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v3-pt.svg" width="100%" alt="Bootcamp Amazing Data Intelligence"></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./assets/projeto-caixa-v2-pt.svg" width="100%" alt="Caixa de Filmes">
-      <br>
-      <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Caixa de Filmes"></a>
+      <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v3-pt.svg" width="100%" alt="Caixa de Filmes"></a>
     </td>
   </tr>
 </table>
