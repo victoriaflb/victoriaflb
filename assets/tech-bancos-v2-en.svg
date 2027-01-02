@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="346" viewBox="0 0 440 346" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="436" height="334" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="436" height="334" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#A560E8"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#CE82FF"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><ellipse cx="0" cy="-11" rx="15" ry="6" fill="#fff"/><path d="M-15 -11 v22 a15 6 0 0 0 30 0 v-22 a15 6 0 0 1 -30 0" fill="#fff" opacity=".85"/></g>
+<text x="116" y="52" font-size="25" font-weight="800" fill="#FFFFFF">Databases</text><text x="28" y="140" font-size="16.5" font-weight="600" fill="#DCE6EC">Relational modelling, replicas, high</text><text x="28" y="165" font-size="16.5" font-weight="600" fill="#DCE6EC">availability and failover with</text><text x="28" y="190" font-size="16.5" font-weight="600" fill="#DCE6EC">RTO/RPO measurement.</text>
+<rect x="28" y="232" width="122" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="89.0" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">PostgreSQL</text><rect x="160" y="232" width="76" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="198.0" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">MySQL</text><rect x="246" y="232" width="57" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="274.5" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">SQL</text><rect x="313" y="232" width="94" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="360.0" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">RTO/RPO</text>
+</svg>

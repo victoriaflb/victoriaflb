@@ -42,14 +42,14 @@
 <br>
 
 <p align="center">
-  <img src="./assets/tech-engenharia-v1-en.svg" width="49%" alt="Data Engineering">
-  <img src="./assets/tech-ciencia-v1-en.svg" width="49%" alt="Data Science and Analysis">
+  <img src="./assets/tech-engenharia-v2-en.svg" width="49%" alt="Data Engineering">
+  <img src="./assets/tech-ciencia-v2-en.svg" width="49%" alt="Data Science and Analysis">
   <br><br>
-  <img src="./assets/tech-bancos-v1-en.svg" width="49%" alt="Databases">
-  <img src="./assets/tech-versionamento-v1-en.svg" width="49%" alt="Version Control and Tools">
+  <img src="./assets/tech-bancos-v2-en.svg" width="49%" alt="Databases">
+  <img src="./assets/tech-versionamento-v2-en.svg" width="49%" alt="Version Control and Tools">
   <br><br>
-  <img src="./assets/tech-desenvolvimento-v1-en.svg" width="49%" alt="Development Background">
-  <img src="./assets/tech-estudo-v1-en.svg" width="49%" alt="Currently Studying">
+  <img src="./assets/tech-desenvolvimento-v2-en.svg" width="49%" alt="Development Background">
+  <img src="./assets/tech-estudo-v2-en.svg" width="49%" alt="Currently Studying">
 </p>
 
 ---

@@ -42,14 +42,14 @@
 <br>
 
 <p align="center">
-  <img src="./assets/tech-engenharia-v1-pt.svg" width="49%" alt="Engenharia de Dados">
-  <img src="./assets/tech-ciencia-v1-pt.svg" width="49%" alt="Ciência e Análise de Dados">
+  <img src="./assets/tech-engenharia-v2-pt.svg" width="49%" alt="Engenharia de Dados">
+  <img src="./assets/tech-ciencia-v2-pt.svg" width="49%" alt="Ciência e Análise de Dados">
   <br><br>
-  <img src="./assets/tech-bancos-v1-pt.svg" width="49%" alt="Bancos de Dados">
-  <img src="./assets/tech-versionamento-v1-pt.svg" width="49%" alt="Versionamento e Ferramentas">
+  <img src="./assets/tech-bancos-v2-pt.svg" width="49%" alt="Bancos de Dados">
+  <img src="./assets/tech-versionamento-v2-pt.svg" width="49%" alt="Versionamento e Ferramentas">
   <br><br>
-  <img src="./assets/tech-desenvolvimento-v1-pt.svg" width="49%" alt="Base de Desenvolvimento">
-  <img src="./assets/tech-estudo-v1-pt.svg" width="49%" alt="Em estudo ativo">
+  <img src="./assets/tech-desenvolvimento-v2-pt.svg" width="49%" alt="Base de Desenvolvimento">
+  <img src="./assets/tech-estudo-v2-pt.svg" width="49%" alt="Em estudo ativo">
 </p>
 
 ---

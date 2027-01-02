@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="346" viewBox="0 0 440 346" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="436" height="334" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="436" height="334" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<circle cx="58" cy="58" r="47" fill="none" stroke="#1CB0F6" stroke-width="9"><animate attributeName="r" values="47;51;47" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.55;1" dur="2s" repeatCount="indefinite"/></circle>
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#1899D6"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#1CB0F6"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><path d="M0 -13 C-7 -18 -16 -18 -20 -15 V14 C-16 11 -7 11 0 16 C7 11 16 11 20 14 V-15 C16 -18 7 -18 0 -13 Z" fill="#fff"/><path d="M0 -13 V16" stroke="#00000033" stroke-width="3"/></g>
+<text x="116" y="52" font-size="25" font-weight="800" fill="#FFFFFF">Currently</text><text x="116" y="82" font-size="25" font-weight="800" fill="#FFFFFF">Studying</text><text x="28" y="140" font-size="16.5" font-weight="600" fill="#DCE6EC">Data Engineering and Data Science</text><text x="28" y="165" font-size="16.5" font-weight="600" fill="#DCE6EC">(MBA — UNIESP) and English at CNA.</text>
+<rect x="28" y="232" width="122" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="89.0" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">MBA UNIESP</text><rect x="160" y="232" width="131" height="34" rx="17" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="225.5" y="255" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">English CNA</text>
+</svg>
