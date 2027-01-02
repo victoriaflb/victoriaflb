@@ -27,13 +27,25 @@
 
 ---
 
-<p align="center"><img src="./assets/unidade-1-en.svg" width="100%" alt="Unit 1"></p>
+<p align="center"><img src="./assets/unidade-1-en.svg" width="100%" alt="Unit 1 — About me"></p>
 
 <p align="center"><img src="./assets/sobre-mim-v3-en.svg" width="100%" alt="About me"></p>
 
 ---
 
-<p align="center"><img src="./assets/unidade-2-en.svg" width="100%" alt="Unit 2"></p>
+<p align="center"><img src="./assets/unidade-projetos-v2-en.svg" width="100%" alt="Unit 2 — Featured Projects"></p>
+
+<p align="center">
+  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v5-en.svg" width="49%" alt="Medallion Pipeline — League of Legends"></a>
+  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v5-en.svg" width="49%" alt="Incident B — PostgreSQL Failover"></a>
+  <br><br>
+  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v5-en.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
+  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v5-en.svg" width="49%" alt="Caixa de Filmes (Movie Box)"></a>
+</p>
+
+---
+
+<p align="center"><img src="./assets/unidade-tech-v2-en.svg" width="100%" alt="Unit 3 — Technologies and Tools"></p>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,git,github,linux,java,js" height="50" alt="Tool icons: Python, MySQL, PostgreSQL, Docker, Git, GitHub, Linux, Java and JavaScript">
@@ -52,34 +64,7 @@
 
 ---
 
-<p align="center"><img src="./assets/unidade-3-en.svg" width="100%" alt="Unit 3"></p>
-
-<p align="center">
-  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v5-en.svg" width="49%" alt="Medallion Pipeline — League of Legends"></a>
-  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v5-en.svg" width="49%" alt="Incident B — PostgreSQL Failover"></a>
-  <br><br>
-  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v5-en.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
-  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v5-en.svg" width="49%" alt="Caixa de Filmes (Movie Box)"></a>
-</p>
-
----
-
-<p align="center"><img src="./assets/unidade-4-en.svg" width="100%" alt="Unit 4"></p>
-
-| Skill / Feature | Reference repository |
-| :-- | :-- |
-| **Medallion architecture (Bronze/Silver/Gold)** | [Medallion Pipeline — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
-| **Apache Spark / PySpark, MinIO and Parquet** | [Medallion Pipeline — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
-| **Data quality and record quarantine** | [Medallion Pipeline — League of Legends](https://github.com/victoriaflb/medalhao-lol-ranked-matches) |
-| **PostgreSQL, replicas and failover (RTO/RPO)** | [Incident B](https://github.com/victoriaflb/incidente-B) |
-| **Data analysis in Jupyter Notebook** | [Bootcamp Amazing Data Intelligence](https://github.com/victoriaflb/bootcamp-amazing-data-intelligence) |
-| **Mobile development (Dart/Flutter)** | [Caixa de Filmes](https://github.com/victoriaflb/caixadefilmes) |
-| **Java and object-oriented programming** | [DIO Challenge — Modelling iPhone UML](https://github.com/victoriaflb/Challenge-DIO-Modelando-Iphone-UML) • [DIO Java Basics Track](https://github.com/victoriaflb/dio-trilha-java-basico) |
-| **Front-end (HTML, CSS, JavaScript, TypeScript)** | [Spotify Replica](https://github.com/victoriaflb/ReplicaSpotify) • [G1 Clone](https://github.com/victoriaflb/G1_clone) • [Pokédex](https://github.com/victoriaflb/POKEDEX) |
-
----
-
-<p align="center"><img src="./assets/formacao-banner-v8-en.svg" width="100%" alt="Section 1, Unit 5 — Education"></p>
+<p align="center"><img src="./assets/formacao-banner-v9-en.svg" width="100%" alt="Section 1, Unit 4 — Education"></p>
 <p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v8-en.svg" width="100%" alt="Biomedicine UNIPÊ, completed in 2022 — click to open the portfolio"></a></p>
 <p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v8-en.svg" width="100%" alt="Systems Analysis and Development UNIPÊ, completed in 2024 — click to open the portfolio"></a></p>
 <p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v8-en.svg" width="100%" alt="MBA in Data Engineering and Data Science UNIESP, in progress, completion in 2027 — click to see the Medallion project"></a></p>
@@ -99,15 +84,7 @@
 
 ---
 
-<p align="center"><img src="./assets/unidade-6-en.svg" width="100%" alt="Unit 6"></p>
-
-<div align="center">
-  <img alt="Snake animation eating victoriaflb GitHub contributions" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=github" width="100%">
-</div>
-
----
-
-<p align="center"><img src="./assets/unidade-7-en.svg" width="100%" alt="Unit 7"></p>
+<p align="center"><img src="./assets/unidade-contato-v2-en.svg" width="100%" alt="Unit 5 — Contact"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mvicfarias/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-linkedin-v1.svg" alt="LinkedIn" height="64"></a>
