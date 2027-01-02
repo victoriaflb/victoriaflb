@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-label="Maria Victória Farias — Data Science · Data Engineering. Ready to level up in data?">
+<rect x="4" y="10" width="912" height="320" rx="28" fill="#58CC02"/><rect x="4" y="298" width="912" height="32" rx="16" fill="#46A302"/>
+<text x="46" y="72" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="900" fill="#fff">victoriadev</text>
+<text x="48" y="108" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#D7FFB8">Maria Victória Farias · Data Science · Data Engineering</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0;0 -5;0 0" keyTimes="0;0.35;0.55;0.75;1" dur="2.4s" repeatCount="indefinite"/><g transform="translate(70,118) scale(0.78)">
+  <!-- cachos castanhos dos lados -->
+  <g fill="#4A2C1A">
+    <circle cx="52" cy="118" r="17"/><circle cx="46" cy="142" r="15"/><circle cx="54" cy="164" r="13"/>
+    <circle cx="208" cy="118" r="17"/><circle cx="214" cy="142" r="15"/><circle cx="206" cy="164" r="13"/>
+  </g>
+  <!-- corpo verde -->
+  <ellipse cx="130" cy="140" rx="82" ry="88" fill="#58CC02"/>
+  <ellipse cx="130" cy="140" rx="82" ry="88" fill="none" stroke="#46A302" stroke-width="5"/>
+  <!-- asas -->
+  <ellipse cx="54" cy="168" rx="20" ry="38" fill="#46A302" transform="rotate(18 54 168)"/>
+  <ellipse cx="206" cy="168" rx="20" ry="38" fill="#46A302" transform="rotate(-18 206 168)"/>
+  <!-- barriga -->
+  <ellipse cx="130" cy="188" rx="46" ry="40" fill="#D7FFB8"/>
+  <!-- bandana preta paisley -->
+  <path d="M48 108 Q52 38 130 34 Q208 38 212 108 Q170 84 130 84 Q90 84 48 108 Z" fill="#1A1A1A"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.4">
+    <path d="M82 62 q7 -10 13 0 q-6 9 -13 0"/><path d="M122 50 q7 -10 13 0 q-6 9 -13 0"/>
+    <path d="M162 62 q7 -10 13 0 q-6 9 -13 0"/><path d="M100 76 q6 -8 11 0 q-5 7 -11 0"/>
+    <path d="M146 76 q6 -8 11 0 q-5 7 -11 0"/>
+  </g>
+  <circle cx="210" cy="92" r="11" fill="#1A1A1A"/>
+  <path d="M210 92 l20 16 l-14 4 l-10 -12 Z" fill="#1A1A1A"/>
+  <!-- olhos -->
+  <circle cx="98" cy="128" r="27" fill="#FFFFFF"/>
+  <circle cx="162" cy="128" r="27" fill="#FFFFFF"/>
+  <circle cx="100" cy="132" r="11" fill="#2B2B2B"/>
+  <circle cx="160" cy="132" r="11" fill="#2B2B2B"/>
+  <circle cx="104" cy="128" r="4" fill="#FFFFFF"/>
+  <circle cx="164" cy="128" r="4" fill="#FFFFFF"/>
+  <!-- óculos redondos escuros -->
+  <g fill="none" stroke="#222222" stroke-width="5">
+    <circle cx="98" cy="128" r="31"/><circle cx="162" cy="128" r="31"/>
+    <path d="M129 124 Q130 118 131 124"/>
+  </g>
+  <ellipse cx="98" cy="128" rx="26" ry="0" fill="#58CC02"><animate attributeName="ry" values="0;0;26;0;0" keyTimes="0;0.88;0.92;0.96;1" dur="3.6s" repeatCount="indefinite"/></ellipse><ellipse cx="162" cy="128" rx="26" ry="0" fill="#58CC02"><animate attributeName="ry" values="0;0;26;0;0" keyTimes="0;0.88;0.92;0.96;1" dur="3.6s" repeatCount="indefinite"/></ellipse>
+  <!-- sobrancelhas -->
+  <path d="M76 94 Q98 86 118 94" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M142 94 Q162 86 184 94" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/>
+  <!-- bico laranja -->
+  <path d="M112 152 Q130 142 148 152 Q142 170 130 172 Q118 170 112 152 Z" fill="#FF9600"/>
+  <!-- piercing argola dourado perto do bico -->
+  <circle cx="150" cy="166" r="7" fill="none" stroke="#FFC800" stroke-width="3.4"/>
+  <!-- brincos prateados -->
+  <circle cx="48" cy="158" r="9" fill="none" stroke="#C0C0C0" stroke-width="3.4"/>
+  <circle cx="212" cy="158" r="9" fill="none" stroke="#C0C0C0" stroke-width="3.4"/>
+  <circle cx="220" cy="146" r="6" fill="none" stroke="#C0C0C0" stroke-width="3"/>
+  <!-- colar de contas pretas e marrons -->
+  <g>
+    <circle cx="94" cy="196" r="6" fill="#1A1A1A"/><circle cx="108" cy="206" r="6" fill="#6B4226"/>
+    <circle cx="124" cy="210" r="6" fill="#1A1A1A"/><circle cx="140" cy="210" r="6" fill="#6B4226"/>
+    <circle cx="154" cy="206" r="6" fill="#1A1A1A"/><circle cx="166" cy="196" r="6" fill="#6B4226"/>
+  </g>
+  <!-- pés -->
+  <rect x="96" y="230" width="26" height="9" rx="4.5" fill="#FF9600"/>
+  <rect x="138" y="230" width="26" height="9" rx="4.5" fill="#FF9600"/>
+</g></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3s" repeatCount="indefinite"/><rect x="330" y="150" width="520" height="92" rx="24" fill="#fff"/><rect x="330" y="226" width="520" height="16" rx="8" fill="#E5E5E5"/><path d="M330 190 L292 206 L330 222 Z" fill="#fff"/><text x="590" y="206" text-anchor="middle" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="900" fill="#3C3C3C">Ready to level up in data?</text></g>
+<g><rect x="330" y="268" width="520" height="22" rx="11" fill="#46A302"/><rect x="336" y="272" width="430" height="14" rx="7" fill="#A5ED6E"><animate attributeName="width" values="60;430;430;60" keyTimes="0;0.7;0.9;1" dur="4s" repeatCount="indefinite"/></rect><text x="330" y="262" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="900" fill="#FFC800">★<animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></text><text x="352" y="262" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="900" fill="#FF4B4B">♥<animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/></text><text x="374" y="262" font-family="Nunito,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="900" fill="#1CB0F6">◆<animate attributeName="opacity" values="1;0.3;1" begin="0.8s" dur="1.6s" repeatCount="indefinite"/></text></g>
+</svg>

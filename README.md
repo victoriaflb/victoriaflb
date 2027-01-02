@@ -8,7 +8,7 @@
 
 <!-- HERO -->
 <p align="center">
-  <img src="./assets/hero-pt.svg" width="100%" alt="Maria Victória Farias, Ciência de Dados e Engenharia de Dados. Coruja mascote de bandana dizendo: Bora subir de nível em dados?">
+  <img src="./assets/hero-v2-pt.svg" width="100%" alt="Maria Victória Farias, Ciência de Dados e Engenharia de Dados. Coruja mascote de bandana dizendo: Bora subir de nível em dados?">
 </p>
 
 <p align="center">
