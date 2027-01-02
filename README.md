@@ -29,7 +29,7 @@
 
 <p align="center"><img src="./assets/unidade-1-pt.svg" width="100%" alt="Unidade 1"></p>
 
-<p align="center"><img src="./assets/sobre-mim-v2-pt.svg" width="100%" alt="Sobre mim"></p>
+<p align="center"><img src="./assets/sobre-mim-v3-pt.svg" width="100%" alt="Sobre mim"></p>
 
 ---
 
