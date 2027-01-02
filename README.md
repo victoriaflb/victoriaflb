@@ -6,16 +6,10 @@
   </a>
 </p>
 
-<!-- CABEÇALHO -->
+<!-- HERO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:46A302,50:58CC02,100:89E219&height=220&section=header&text=Maria%20Vict%C3%B3ria%20Farias&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ci%C3%AAncia%20de%20Dados%20%C2%B7%20Engenharia%20de%20Dados&descAlignY=60&descSize=20" width="100%" alt="Banner ilustrado com ondas em degradê verde exibindo o título: Maria Victória Farias, Ciência de Dados e Engenharia de Dados">
+  <img src="./assets/hero-pt.svg" width="100%" alt="Maria Victória Farias, Ciência de Dados e Engenharia de Dados. Coruja mascote de bandana dizendo: Bora subir de nível em dados?">
 </p>
-
-<p align="center">
-  <img src="./assets/coruja.svg" width="190" alt="Coruja mascote verde com bandana preta de estampa branca, cachos castanhos, óculos redondos, argola dourada perto do bico, brincos prateados e colar de contas">
-</p>
-
-<p align="center"><b>🦉 Bora subir de nível em dados?</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=20&duration=2800&pause=900&color=58CC02&center=true&vCenter=true&width=850&lines=Engenharia+e+Ci%C3%AAncia+de+Dados;Python+%7C+SQL+%7C+Apache+Spark;Pipelines+Bronze+%2F+Silver+%2F+Gold;Em+busca+de+oportunidade+J%C3%BAnior+ou+Est%C3%A1gio+em+Dados" alt="Texto digitado animado: Engenharia e Ciência de Dados, Python, SQL e Apache Spark, pipelines Bronze, Silver e Gold, em busca de oportunidade Júnior ou Estágio em Dados">
@@ -23,7 +17,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="42">
+    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="56">
   </a>
 </p>
 
@@ -31,9 +25,7 @@
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%201%20%C2%B7%20Sobre%20mim-58CC02?style=for-the-badge" alt="Unidade 1: Sobre mim"></p>
-
-## 👩🏻‍💻 Sobre mim
+<p align="center"><img src="./assets/unidade-1-pt.svg" width="100%" alt="Unidade 1"></p>
 
 Sou profissional em transição para a área de dados, com foco em **engenharia e ciência de dados**: construção de pipelines, modelagem e qualidade de dados, bancos de dados relacionais e análise exploratória. Publico meus projetos com código aberto e documentação das decisões técnicas.
 
@@ -41,9 +33,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%202%20%C2%B7%20Tecnologias%20e%20Ferramentas-1CB0F6?style=for-the-badge" alt="Unidade 2: Tecnologias e Ferramentas"></p>
-
-## 🛠️ Tecnologias e Ferramentas
+<p align="center"><img src="./assets/unidade-2-pt.svg" width="100%" alt="Unidade 2"></p>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,git,github,linux,java,js" height="50" alt="Ícones de ferramentas: Python, MySQL, PostgreSQL, Docker, Git, GitHub, Linux, Java e JavaScript">
@@ -62,9 +52,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%203%20%C2%B7%20Projetos%20em%20destaque-CE82FF?style=for-the-badge" alt="Unidade 3: Projetos em destaque"></p>
-
-## 🌟 Projetos em destaque
+<p align="center"><img src="./assets/unidade-3-pt.svg" width="100%" alt="Unidade 3"></p>
 
 <table>
   <tr>
@@ -74,7 +62,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
       <p><b>Destaques técnicos:</b> arquitetura <b>Bronze / Silver / Gold</b>, <code>PySpark</code>, <code>MinIO</code>, <code>Parquet</code>, schemas explícitos, testes de qualidade com bloqueio de publicação e quarentena de partidas incompletas.</p>
       <p><img src="./assets/progresso-medalhao.svg" width="300" alt="Barra de progresso da lição concluída"></p>
       <p>
-        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/ver-codigo.svg" alt="Ver código" height="42"></a>
+        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -83,7 +71,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
       <p><b>Destaques técnicos:</b> replicação, estratégia de recuperação de desastre e ambiente conteinerizado com <code>Docker</code>.</p>
       <p><img src="./assets/progresso-incidente.svg" width="300" alt="Barra de progresso da lição concluída"></p>
       <p>
-        <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/ver-codigo.svg" alt="Ver código" height="42"></a>
+        <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
       </p>
     </td>
   </tr>
@@ -94,7 +82,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
       <p><b>Destaques técnicos:</b> exploração e análise de dados em <code>Python</code> com notebooks documentados.</p>
       <p><img src="./assets/progresso-bootcamp.svg" width="300" alt="Barra de progresso da lição concluída"></p>
       <p>
-        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/ver-codigo.svg" alt="Ver código" height="42"></a>
+        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -103,7 +91,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
       <p><b>Destaques técnicos:</b> desenvolvimento mobile multiplataforma e consumo de dados em aplicativo.</p>
       <p><img src="./assets/progresso-caixa.svg" width="300" alt="Barra de progresso da lição concluída"></p>
       <p>
-        <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/ver-codigo.svg" alt="Ver código" height="42"></a>
+        <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
       </p>
     </td>
   </tr>
@@ -111,9 +99,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%204%20%C2%B7%20Onde%20cada%20habilidade%20aparece-FF9600?style=for-the-badge" alt="Unidade 4: Onde cada habilidade aparece"></p>
-
-## 🧩 Onde cada habilidade aparece
+<p align="center"><img src="./assets/unidade-4-pt.svg" width="100%" alt="Unidade 4"></p>
 
 | Habilidade / Recurso | Repositório de referência |
 | :-- | :-- |
@@ -128,21 +114,13 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%205%20%C2%B7%20Forma%C3%A7%C3%A3o-58CC02?style=for-the-badge" alt="Unidade 5: Formação"></p>
+<p align="center"><img src="./assets/unidade-5-pt.svg" width="100%" alt="Unidade 5"></p>
 
-## 🎓 Formação
-
-| Formação | Instituição | Status |
-| :-- | :-- | :-- |
-| **MBA em Engenharia e Ciência de Dados** | UNIESP | 🔒 Em andamento — conclusão em 2027 |
-| **Análise e Desenvolvimento de Sistemas** | UNIPÊ | ⭐ Concluída em 2024 |
-| **Biomedicina** | UNIPÊ | ⭐ Concluída em 2022 |
+<p align="center"><img src="./assets/trilha-formacao-pt.svg" width="100%" alt="Trilha de formação: Biomedicina UNIPÊ concluída em 2022, Análise e Desenvolvimento de Sistemas UNIPÊ concluída em 2024, MBA em Engenharia e Ciência de Dados UNIESP em andamento, conclusão em 2027"></p>
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%206%20%C2%B7%20Contribui%C3%A7%C3%B5es-1CB0F6?style=for-the-badge" alt="Unidade 6: Contribuições"></p>
-
-## 🐍 Contribuições
+<p align="center"><img src="./assets/unidade-6-pt.svg" width="100%" alt="Unidade 6"></p>
 
 <div align="center">
   <img alt="Animação de cobrinha comendo as contribuições de victoriaflb no GitHub" src="https://gitshine.com/card/victoriaflb?layout=snake&theme=github" width="100%">
@@ -150,16 +128,14 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="https://img.shields.io/badge/Unidade%207%20%C2%B7%20Contato-FF4B4B?style=for-the-badge" alt="Unidade 7: Contato"></p>
-
-## 📫 Contato
+<p align="center"><img src="./assets/unidade-7-pt.svg" width="100%" alt="Unidade 7"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="42">
+    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="56">
   </a>
   &nbsp;
-  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/email.svg" alt="victoriadevnginx@hotmail.com" height="42"></a>
+  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/email.svg" alt="victoriadevnginx@hotmail.com" height="56"></a>
 </p>
 
 <p align="center">
