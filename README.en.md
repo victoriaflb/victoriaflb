@@ -12,13 +12,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=20&duration=2800&pause=900&color=58CC02&center=true&vCenter=true&width=850&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
+  <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=18&duration=2800&pause=900&color=58CC02&center=true&vCenter=true&width=900&lines=Data+Engineering+and+Data+Science;Python+%7C+SQL+%7C+Apache+Spark;Bronze+%2F+Silver+%2F+Gold+Pipelines;Looking+for+a+Junior+or+Internship+role+in+Data" alt="Animated typing text: Data Engineering and Data Science, Python, SQL and Apache Spark, Bronze, Silver and Gold pipelines, looking for a Junior or Internship role in Data">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="56">
-  </a>
+  <a href="https://www.linkedin.com/in/mvicfarias/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-linkedin-v1.svg" alt="LinkedIn" height="64"></a>
+  <a href="https://www.instagram.com/villagenginx/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-instagram-v1.svg" alt="Instagram @villagenginx" height="64"></a>
+  <a href="https://github.com/victoriaflb" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-github-v1.svg" alt="GitHub victoriaflb" height="64"></a>
+  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/rede-email-v1.svg" alt="Email victoriadevnginx@hotmail.com" height="64"></a>
+  <a href="https://portfolio-victoriadev.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-portfolio-v1.svg" alt="Portfolio" height="64"></a>
 </p>
 
 
@@ -110,11 +112,11 @@ I am transitioning into the data field, focusing on **data engineering and data 
 <p align="center"><img src="./assets/unidade-7-en.svg" width="100%" alt="Unit 7"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maria-vict%C3%B3ria-farias-683810261" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/linkedin.svg" alt="LinkedIn Maria Victória Farias" height="56">
-  </a>
-  &nbsp;
-  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/email.svg" alt="victoriadevnginx@hotmail.com" height="56"></a>
+  <a href="https://www.linkedin.com/in/mvicfarias/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-linkedin-v1.svg" alt="LinkedIn" height="64"></a>
+  <a href="https://www.instagram.com/villagenginx/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-instagram-v1.svg" alt="Instagram @villagenginx" height="64"></a>
+  <a href="https://github.com/victoriaflb" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-github-v1.svg" alt="GitHub victoriaflb" height="64"></a>
+  <a href="mailto:victoriadevnginx@hotmail.com"><img src="./assets/rede-email-v1.svg" alt="Email victoriadevnginx@hotmail.com" height="64"></a>
+  <a href="https://portfolio-victoriadev.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-portfolio-v1.svg" alt="Portfolio" height="64"></a>
 </p>
 
 <p align="center">
