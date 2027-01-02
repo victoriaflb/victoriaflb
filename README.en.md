@@ -29,7 +29,7 @@
 
 <p align="center"><img src="./assets/unidade-1-en.svg" width="100%" alt="Unit 1 — About me"></p>
 
-<h3 align="center">I'm a professional transitioning into data, focused on data engineering and data science: building pipelines, data modeling and quality, relational databases and exploratory analysis. I publish my projects as open source with documented technical decisions.</h3>
+<h3 align="justify">I'm a professional transitioning into data, focused on data engineering and data science: building pipelines, data modeling and quality, relational databases and exploratory analysis. I publish my projects as open source with documented technical decisions.</h3>
 
 ---
 
