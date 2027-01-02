@@ -114,7 +114,7 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="./assets/trilha-formacao-v5-pt.svg" width="100%" alt="Formação: Biomedicina UNIPÊ concluída em 2022, Análise e Desenvolvimento de Sistemas UNIPÊ concluída em 2024, MBA em Engenharia e Ciência de Dados UNIESP em andamento, conclusão em 2027"></p>
+<p align="center"><img src="./assets/trilha-formacao-v6-pt.svg" width="100%" alt="Formação: Biomedicina UNIPÊ concluída em 2022, Análise e Desenvolvimento de Sistemas UNIPÊ concluída em 2024, MBA em Engenharia e Ciência de Dados UNIESP em andamento, conclusão em 2027"></p>
 
 ---
 
