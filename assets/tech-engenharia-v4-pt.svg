@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="178" viewBox="0 0 920 178" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="916" height="164" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="916" height="164" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<g transform="translate(24,30)">
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#46A302"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#58CC02"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><path d="M0 -16 L18 -7 L0 2 L-18 -7 Z" fill="#fff"/><path d="M-18 2 L0 11 L18 2 L18 8 L0 17 L-18 8 Z" fill="#fff" opacity=".75"/></g>
+</g>
+<text x="152" y="48" font-size="28" font-weight="800" fill="#FFFFFF">Engenharia de Dados</text>
+<text x="152" y="80" font-size="17.5" font-weight="600" fill="#DCE6EC">Pipelines Medalhão Bronze / Silver / Gold, schemas explícitos e testes</text>
+<text x="152" y="104" font-size="17.5" font-weight="600" fill="#DCE6EC">de qualidade de dados.</text>
+<rect x="152" y="122" width="100" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="202.0" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">PySpark</text>
+<rect x="264" y="122" width="81" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="304.5" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">MinIO</text>
+<rect x="357" y="122" width="100" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="407.0" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Parquet</text>
+<rect x="469" y="122" width="110" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="524.0" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Medalhão</text>
+</svg>

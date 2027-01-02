@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="178" viewBox="0 0 920 178" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="916" height="164" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="916" height="164" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<g transform="translate(24,30)">
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#A560E8"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#CE82FF"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><ellipse cx="0" cy="-11" rx="15" ry="6" fill="#fff"/><path d="M-15 -11 v22 a15 6 0 0 0 30 0 v-22 a15 6 0 0 1 -30 0" fill="#fff" opacity=".85"/></g>
+</g>
+<text x="152" y="48" font-size="28" font-weight="800" fill="#FFFFFF">Bancos de Dados</text>
+<text x="152" y="80" font-size="17.5" font-weight="600" fill="#DCE6EC">Modelagem relacional, réplicas, alta disponibilidade e failover com</text>
+<text x="152" y="104" font-size="17.5" font-weight="600" fill="#DCE6EC">medição de RTO/RPO.</text>
+<rect x="152" y="122" width="129" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="216.5" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">PostgreSQL</text>
+<rect x="293" y="122" width="81" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="333.5" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">MySQL</text>
+<rect x="386" y="122" width="62" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="417.0" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">SQL</text>
+<rect x="460" y="122" width="100" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="510.0" y="146" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">RTO/RPO</text>
+</svg>

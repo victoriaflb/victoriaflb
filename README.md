@@ -54,10 +54,10 @@
 <br>
 
 <p align="center">
-  <img src="./assets/tech-engenharia-v3-pt.svg" width="100%" alt="Engenharia de Dados">
-  <img src="./assets/tech-ciencia-v3-pt.svg" width="100%" alt="Ciência e Análise de Dados">
-  <img src="./assets/tech-bancos-v3-pt.svg" width="100%" alt="Bancos de Dados">
-  <img src="./assets/tech-estudo-v3-pt.svg" width="100%" alt="Em estudo ativo">
+  <img src="./assets/tech-engenharia-v4-pt.svg" width="100%" alt="Engenharia de Dados">
+  <img src="./assets/tech-ciencia-v4-pt.svg" width="100%" alt="Ciência e Análise de Dados">
+  <img src="./assets/tech-bancos-v4-pt.svg" width="100%" alt="Bancos de Dados">
+  <img src="./assets/tech-estudo-v4-pt.svg" width="100%" alt="Em estudo ativo">
 </p>
 
 ---
