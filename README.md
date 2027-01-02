@@ -56,43 +56,27 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🏅 Pipeline Medalhão — League of Legends</h3>
-      <p>Pipeline de dados de ponta a ponta sobre partidas ranqueadas de <b>League of Legends</b> (mais de <b>1,8 milhão</b> de registros de participantes), da ingestão do dado bruto até tabelas analíticas que respondem perguntas de negócio sobre desempenho de campeões e fatores de vitória.</p>
-      <p><b>Destaques técnicos:</b> arquitetura <b>Bronze / Silver / Gold</b>, <code>PySpark</code>, <code>MinIO</code>, <code>Parquet</code>, schemas explícitos, testes de qualidade com bloqueio de publicação e quarentena de partidas incompletas.</p>
-      <p><img src="./assets/progresso-medalhao.svg" width="300" alt="Barra de progresso da lição concluída"></p>
-      <p>
-        <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img src="./assets/projeto-medalhao-v2-pt.svg" width="100%" alt="Pipeline Medalhão — League of Legends">
+      <br>
+      <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Pipeline Medalhão — League of Legends"></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Incidente B — Failover PostgreSQL</h3>
-      <p>Cenário de <b>alta disponibilidade e réplicas (DBaaS)</b>: failover de <b>PostgreSQL</b> após um ataque de ransomware, com medição de <b>RTO</b> (tempo de recuperação) e <b>RPO</b> (perda máxima de dados).</p>
-      <p><b>Destaques técnicos:</b> replicação, estratégia de recuperação de desastre e ambiente conteinerizado com <code>Docker</code>.</p>
-      <p><img src="./assets/progresso-incidente.svg" width="300" alt="Barra de progresso da lição concluída"></p>
-      <p>
-        <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img src="./assets/projeto-incidente-v2-pt.svg" width="100%" alt="Incidente B — Failover PostgreSQL">
+      <br>
+      <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Incidente B — Failover PostgreSQL"></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Bootcamp Amazing Data Intelligence</h3>
-      <p>Projeto de entrega da pós-graduação em <b>Engenharia e Ciência de Dados</b>, com análise de dados desenvolvida em <b>Jupyter Notebook</b>.</p>
-      <p><b>Destaques técnicos:</b> exploração e análise de dados em <code>Python</code> com notebooks documentados.</p>
-      <p><img src="./assets/progresso-bootcamp.svg" width="300" alt="Barra de progresso da lição concluída"></p>
-      <p>
-        <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img src="./assets/projeto-bootcamp-v2-pt.svg" width="100%" alt="Bootcamp Amazing Data Intelligence">
+      <br>
+      <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Bootcamp Amazing Data Intelligence"></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Caixa de Filmes</h3>
-      <p>Trabalho de conclusão da disciplina de <b>Programação para Dispositivos Móveis</b>: aplicativo de catálogo de filmes desenvolvido em <b>Dart/Flutter</b>.</p>
-      <p><b>Destaques técnicos:</b> desenvolvimento mobile multiplataforma e consumo de dados em aplicativo.</p>
-      <p><img src="./assets/progresso-caixa.svg" width="300" alt="Barra de progresso da lição concluída"></p>
-      <p>
-        <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/ver-codigo.svg" alt="Ver código" height="56"></a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img src="./assets/projeto-caixa-v2-pt.svg" width="100%" alt="Caixa de Filmes">
+      <br>
+      <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/botao-codigo-v2-pt.svg" width="240" alt="Ver código: Caixa de Filmes"></a>
     </td>
   </tr>
 </table>
