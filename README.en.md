@@ -114,9 +114,7 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 ---
 
-<p align="center"><img src="./assets/unidade-5-en.svg" width="100%" alt="Unit 5"></p>
-
-<p align="center"><img src="./assets/trilha-formacao-v3-en.svg" width="100%" alt="Education path: Biomedicine UNIPÊ completed in 2022, Systems Analysis and Development UNIPÊ completed in 2024, MBA in Data Engineering and Data Science UNIESP in progress, completion in 2027"></p>
+<p align="center"><img src="./assets/trilha-formacao-v4-en.svg" width="100%" alt="Education: Biomedicine UNIPÊ completed in 2022, Systems Analysis and Development UNIPÊ completed in 2024, MBA in Data Engineering and Data Science UNIESP in progress, completion in 2027"></p>
 
 ---
 
