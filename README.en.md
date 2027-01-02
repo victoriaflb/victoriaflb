@@ -55,11 +55,11 @@ I am transitioning into the data field, focusing on **data engineering and data 
 <p align="center"><img src="./assets/unidade-3-en.svg" width="100%" alt="Unit 3"></p>
 
 <p align="center">
-  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v3-en.svg" width="49%" alt="Medallion Pipeline — League of Legends"></a>
-  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v3-en.svg" width="49%" alt="Incident B — PostgreSQL Failover"></a>
+  <a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/projeto-medalhao-v4-en.svg" width="49%" alt="Medallion Pipeline — League of Legends"></a>
+  <a href="https://github.com/victoriaflb/incidente-B"><img src="./assets/projeto-incidente-v4-en.svg" width="49%" alt="Incident B — PostgreSQL Failover"></a>
   <br>
-  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v3-en.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
-  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v3-en.svg" width="49%" alt="Caixa de Filmes (Movie Box)"></a>
+  <a href="https://github.com/victoriaflb/bootcamp-amazing-data-intelligence"><img src="./assets/projeto-bootcamp-v4-en.svg" width="49%" alt="Bootcamp Amazing Data Intelligence"></a>
+  <a href="https://github.com/victoriaflb/caixadefilmes"><img src="./assets/projeto-caixa-v4-en.svg" width="49%" alt="Caixa de Filmes (Movie Box)"></a>
 </p>
 
 ---
