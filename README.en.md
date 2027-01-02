@@ -114,10 +114,10 @@ I am transitioning into the data field, focusing on **data engineering and data 
 
 ---
 
-<p align="center"><img src="./assets/formacao-banner-v7-en.svg" width="100%" alt="Section 1, Unit 5 — Education"></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v7-en.svg" width="100%" alt="Biomedicine UNIPÊ, completed in 2022 — click to open the portfolio"></a></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v7-en.svg" width="100%" alt="Systems Analysis and Development UNIPÊ, completed in 2024 — click to open the portfolio"></a></p>
-<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v7-en.svg" width="100%" alt="MBA in Data Engineering and Data Science UNIESP, in progress, completion in 2027 — click to see the Medallion project"></a></p>
+<p align="center"><img src="./assets/formacao-banner-v8-en.svg" width="100%" alt="Section 1, Unit 5 — Education"></p>
+<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v8-en.svg" width="100%" alt="Biomedicine UNIPÊ, completed in 2022 — click to open the portfolio"></a></p>
+<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v8-en.svg" width="100%" alt="Systems Analysis and Development UNIPÊ, completed in 2024 — click to open the portfolio"></a></p>
+<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v8-en.svg" width="100%" alt="MBA in Data Engineering and Data Science UNIESP, in progress, completion in 2027 — click to see the Medallion project"></a></p>
 
 <details>
 <summary><b>📋 View education details</b></summary>

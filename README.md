@@ -114,10 +114,10 @@ Sou profissional em transição para a área de dados, com foco em **engenharia 
 
 ---
 
-<p align="center"><img src="./assets/formacao-banner-v7-pt.svg" width="100%" alt="Seção 1, Unidade 5 — Formação"></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v7-pt.svg" width="100%" alt="Biomedicina UNIPÊ, concluída em 2022 — clique para abrir o portfólio"></a></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v7-pt.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas UNIPÊ, concluída em 2024 — clique para abrir o portfólio"></a></p>
-<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v7-pt.svg" width="100%" alt="MBA em Engenharia e Ciência de Dados UNIESP, em andamento, conclusão em 2027 — clique para ver o projeto Medalhão"></a></p>
+<p align="center"><img src="./assets/formacao-banner-v8-pt.svg" width="100%" alt="Seção 1, Unidade 5 — Formação"></p>
+<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v8-pt.svg" width="100%" alt="Biomedicina UNIPÊ, concluída em 2022 — clique para abrir o portfólio"></a></p>
+<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v8-pt.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas UNIPÊ, concluída em 2024 — clique para abrir o portfólio"></a></p>
+<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v8-pt.svg" width="100%" alt="MBA em Engenharia e Ciência de Dados UNIESP, em andamento, conclusão em 2027 — clique para ver o projeto Medalhão"></a></p>
 
 <details>
 <summary><b>📋 Ver detalhes da formação</b></summary>
