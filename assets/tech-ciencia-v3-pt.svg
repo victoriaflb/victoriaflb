@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="916" height="198" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="916" height="198" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<g transform="translate(24,48)">
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#1899D6"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#1CB0F6"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><rect x="-16" y="-2" width="8" height="16" rx="2" fill="#fff"/><rect x="-4" y="-12" width="8" height="26" rx="2" fill="#fff"/><rect x="8" y="-7" width="8" height="21" rx="2" fill="#fff"/></g>
+</g>
+<text x="152" y="62" font-size="28" font-weight="800" fill="#FFFFFF">Ciência e Análise de Dados</text>
+<text x="152" y="98" font-size="17.5" font-weight="600" fill="#DCE6EC">Análise exploratória e perguntas de negócio respondidas a partir da</text>
+<text x="152" y="124" font-size="17.5" font-weight="600" fill="#DCE6EC">camada Gold.</text>
+<rect x="152" y="152" width="91" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="197.5" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Python</text>
+<rect x="255" y="152" width="100" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="305.0" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Jupyter</text>
+<rect x="367" y="152" width="62" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="398.0" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">EDA</text>
+<rect x="441" y="152" width="72" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="477.0" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Gold</text>
+</svg>

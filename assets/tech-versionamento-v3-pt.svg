@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" font-family="Nunito,'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif">
+<rect x="2" y="10" width="916" height="198" rx="24" fill="#37464F"/>
+<rect x="2" y="2" width="916" height="198" rx="24" fill="#1B2B33" stroke="#37464F" stroke-width="2"/>
+<g transform="translate(24,48)">
+<ellipse cx="58" cy="65" rx="38" ry="31" fill="#E08600"/><ellipse cx="58" cy="58" rx="38" ry="31" fill="#FF9600"/><ellipse cx="46" cy="41" rx="16" ry="7" fill="#FFFFFF" opacity=".28"/>
+<g transform="translate(58,58)"><circle cx="-10" cy="-13" r="6" fill="#fff"/><circle cx="-10" cy="13" r="6" fill="#fff"/><circle cx="12" cy="-13" r="6" fill="#fff"/><path d="M-10 -7 v14 M12 -7 c0 12 -14 8 -20 14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</g>
+<text x="152" y="62" font-size="28" font-weight="800" fill="#FFFFFF">Versionamento &amp; Ferramentas</text>
+<text x="152" y="98" font-size="17.5" font-weight="600" fill="#DCE6EC">Controle de versão, conteinerização e ambiente Linux no dia a dia dos</text>
+<text x="152" y="124" font-size="17.5" font-weight="600" fill="#DCE6EC">projetos.</text>
+<rect x="152" y="152" width="62" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="183.0" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Git</text>
+<rect x="226" y="152" width="91" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="271.5" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">GitHub</text>
+<rect x="329" y="152" width="91" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="374.5" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Docker</text>
+<rect x="432" y="152" width="81" height="36" rx="18" fill="#131F24" stroke="#37464F" stroke-width="2"/><text x="472.5" y="176" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Linux</text>
+</svg>
