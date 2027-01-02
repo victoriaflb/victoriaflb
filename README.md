@@ -64,27 +64,7 @@
 
 ---
 
-<p align="center"><img src="./assets/formacao-banner-v9-pt.svg" width="100%" alt="Seção 1, Unidade 4 — Formação"></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v8-pt.svg" width="100%" alt="Biomedicina UNIPÊ, concluída em 2022 — clique para abrir o portfólio"></a></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v8-pt.svg" width="100%" alt="Análise e Desenvolvimento de Sistemas UNIPÊ, concluída em 2024 — clique para abrir o portfólio"></a></p>
-<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v8-pt.svg" width="100%" alt="MBA em Engenharia e Ciência de Dados UNIESP, em andamento, conclusão em 2027 — clique para ver o projeto Medalhão"></a></p>
-
-<details>
-<summary><b>📋 Ver detalhes da formação</b></summary>
-
-<br>
-
-| Formação | Instituição | Status |
-| :-- | :-- | :-- |
-| **Biomedicina** | UNIPÊ | Concluída em 2022 |
-| **Análise e Desenvolvimento de Sistemas** | UNIPÊ | Concluída em 2024 |
-| **MBA em Engenharia e Ciência de Dados** | UNIESP | Em andamento — conclusão em 2027 |
-
-</details>
-
----
-
-<p align="center"><img src="./assets/unidade-contato-v2-pt.svg" width="100%" alt="Unidade 5 — Contato"></p>
+<p align="center"><img src="./assets/unidade-contato-v3-pt.svg" width="100%" alt="Unidade 4 — Contato"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mvicfarias/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-linkedin-v1.svg" alt="LinkedIn" height="64"></a>

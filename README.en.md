@@ -64,27 +64,7 @@
 
 ---
 
-<p align="center"><img src="./assets/formacao-banner-v9-en.svg" width="100%" alt="Section 1, Unit 4 — Education"></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-biomedicina-v8-en.svg" width="100%" alt="Biomedicine UNIPÊ, completed in 2022 — click to open the portfolio"></a></p>
-<p align="center"><a href="https://portfolio-victoriadev.vercel.app"><img src="./assets/formacao-no-ads-v8-en.svg" width="100%" alt="Systems Analysis and Development UNIPÊ, completed in 2024 — click to open the portfolio"></a></p>
-<p align="center"><a href="https://github.com/victoriaflb/medalhao-lol-ranked-matches"><img src="./assets/formacao-no-mba-v8-en.svg" width="100%" alt="MBA in Data Engineering and Data Science UNIESP, in progress, completion in 2027 — click to see the Medallion project"></a></p>
-
-<details>
-<summary><b>📋 View education details</b></summary>
-
-<br>
-
-| Degree | Institution | Status |
-| :-- | :-- | :-- |
-| **Biomedicine** | UNIPÊ | Completed in 2022 |
-| **Systems Analysis and Development** | UNIPÊ | Completed in 2024 |
-| **MBA in Data Engineering and Data Science** | UNIESP | In progress — completion in 2027 |
-
-</details>
-
----
-
-<p align="center"><img src="./assets/unidade-contato-v2-en.svg" width="100%" alt="Unit 5 — Contact"></p>
+<p align="center"><img src="./assets/unidade-contato-v3-en.svg" width="100%" alt="Unit 4 — Contact"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mvicfarias/" target="_blank" rel="noopener noreferrer"><img src="./assets/rede-linkedin-v1.svg" alt="LinkedIn" height="64"></a>
